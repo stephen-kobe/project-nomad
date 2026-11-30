@@ -19,18 +19,21 @@ export default function DebugInfoModal({ open, onClose }: DebugInfoModalProps) {
     setLoading(true)
     setCopied(false)
 
-    api.getDebugInfo().then((text) => {
-      if (text) {
-        const browserLine = `Browser: ${navigator.userAgent}`
-        setDebugText(text + '\n' + browserLine)
-      } else {
-        setDebugText('Failed to load debug info. Please try again.')
-      }
-      setLoading(false)
-    }).catch(() => {
-      setDebugText('Failed to load debug info. Please try again.')
-      setLoading(false)
-    })
+    api
+      .getDebugInfo()
+      .then((text) => {
+        if (text) {
+          const browserLine = `Browser: ${navigator.userAgent}`
+          setDebugText(text + '\n' + browserLine)
+        } else {
+          setDebugText('Impossible de charger les informations techniques. Réessayez.')
+        }
+        setLoading(false)
+      })
+      .catch(() => {
+        setDebugText('Impossible de charger les informations techniques. Réessayez.')
+        setLoading(false)
+      })
   }, [open])
 
   const handleCopy = async () => {
@@ -52,20 +55,20 @@ export default function DebugInfoModal({ open, onClose }: DebugInfoModalProps) {
     <StyledModal
       open={open}
       onClose={onClose}
-      title="Debug Info"
+      title="Informations techniques"
       icon={<IconBug className="size-8 text-desert-green" />}
-      cancelText="Close"
+      cancelText="Fermer"
       onCancel={onClose}
     >
       <p className="text-sm text-gray-500 mb-3 text-left">
-        This is non-sensitive system info you can share when reporting issues.
-        No passwords, IPs, or API keys are included.
+        This is non-sensitive system info you can share when reporting issues. No passwords, IPs, or
+        API keys are included.
       </p>
 
       <textarea
         id="debug-info-text"
         readOnly
-        value={loading ? 'Loading...' : debugText}
+        value={loading ? 'Chargement…' : debugText}
         rows={18}
         className="w-full font-mono text-xs text-black bg-gray-50 border border-gray-200 rounded-md p-3 resize-none focus:outline-none text-left"
       />
@@ -79,12 +82,12 @@ export default function DebugInfoModal({ open, onClose }: DebugInfoModalProps) {
           {copied ? (
             <>
               <IconCheck className="size-4" />
-              Copied!
+              Copié !
             </>
           ) : (
             <>
               <IconCopy className="size-4" />
-              Copy to Clipboard
+              Copier dans le presse-papiers
             </>
           )}
         </button>
@@ -95,7 +98,7 @@ export default function DebugInfoModal({ open, onClose }: DebugInfoModalProps) {
           rel="noopener noreferrer"
           className="text-sm text-desert-green hover:underline"
         >
-          Open a GitHub Issue
+          Signaler un problème sur GitHub
         </a>
       </div>
     </StyledModal>

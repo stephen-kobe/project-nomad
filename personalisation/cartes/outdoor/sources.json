@@ -1,0 +1,152 @@
+{
+  "scope": "France métropolitaine et Corse",
+  "source": {
+    "provider": "OpenStreetMap / Geofabrik",
+    "url": "https://download.geofabrik.de/europe/france-261126.osm.pbf",
+    "md5": "58cceb75c11ec4c3609c2854d34f7008",
+    "date": "2026-11-26",
+    "license": "ODbL-1.0"
+  },
+  "counts": {
+    "routes": {
+      "bicycle": 8196,
+      "hiking": 45682,
+      "foot": 1233,
+      "mtb": 3470
+    },
+    "pois": {
+      "viewpoint": 18929,
+      "parking": 479306,
+      "camp": 12857,
+      "toilets": 36354,
+      "shelter": 49202,
+      "water": 28901
+    },
+    "corseRoutes": 6861,
+    "corsePOIs": {
+      "camp": 253,
+      "viewpoint": 419,
+      "parking": 3151,
+      "water": 535,
+      "shelter": 173,
+      "toilets": 255
+    },
+    "routeWays": 993462,
+    "missingLocations": 0,
+    "areaErrors": 0,
+    "geometryErrors": [],
+    "samples": {
+      "corse": {
+        "poi-camp": [
+          9.165278,
+          41.531389
+        ],
+        "poi-viewpoint": [
+          8.6193309,
+          42.1271568
+        ],
+        "poi-parking": [
+          8.9043692,
+          41.6763276
+        ],
+        "poi-water": [
+          8.7387126,
+          41.9191702
+        ],
+        "poi-shelter": [
+          9.0825937,
+          42.324024
+        ],
+        "poi-toilets": [
+          9.4036374,
+          41.8597453
+        ],
+        "bike": [
+          8.7556698,
+          42.5668284
+        ],
+        "hike": [
+          8.756076,
+          42.5687388
+        ],
+        "gr20": [
+          9.2236944,
+          41.796524
+        ]
+      },
+      "metropole": {
+        "poi-viewpoint": [
+          5.8578411,
+          44.8522968
+        ],
+        "poi-parking": [
+          5.6183396,
+          44.901567
+        ],
+        "poi-camp": [
+          -2.843889,
+          48.663889
+        ],
+        "poi-toilets": [
+          1.5147251,
+          43.5363875
+        ],
+        "poi-shelter": [
+          6.7249451,
+          45.8168426
+        ],
+        "poi-water": [
+          7.4039763,
+          48.4349014
+        ],
+        "hike": [
+          2.3533224,
+          48.8527738
+        ],
+        "bike": [
+          2.3535679,
+          48.8529645
+        ]
+      }
+    },
+    "sourceURL": "https://download.geofabrik.de/europe/france-261126.osm.pbf",
+    "sourceDate": "2026-11-26",
+    "routeRelations": 58581,
+    "memberWays": 1107602,
+    "scope": "France métropolitaine et Corse ; itinéraires et points renseignés dans OpenStreetMap."
+  },
+  "slopes": {
+    "method": "Gradient de Horn, distances au sol corrigées de la latitude",
+    "data": "Altitudes Terrarium Mapterhorn déjà installées",
+    "nativeMaxZoom": 12,
+    "displayMinZoom": 8,
+    "classesDegrees": [
+      0,
+      5,
+      15,
+      25,
+      35,
+      45,
+      90
+    ]
+  },
+  "vectorArchive": {
+    "bytes": 470635812,
+    "sha256": "b4de22f857bc1b17b2da20be94b205853f6dd2d0244773c070f0430f7943a1cf",
+    "minZoom": 6,
+    "maxZoom": 15,
+    "tiles": 528822
+  },
+  "displayMinZoom": {
+    "hiking": 8,
+    "cycling": 8,
+    "poi": 10,
+    "slopes": 8
+  },
+  "defaults": {
+    "hiking": true,
+    "cycling": true,
+    "poi": true,
+    "slopes": true
+  }
+}

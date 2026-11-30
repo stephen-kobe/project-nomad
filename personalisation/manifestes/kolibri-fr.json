@@ -1,0 +1,43 @@
+{
+  "version": "0.19.4",
+  "language": "fr-fr",
+  "authentication_required": true,
+  "imports": [
+    {
+      "channel": "PhET simulations interactives",
+      "channel_id": "3e7b3ae54d9753a7b2ff43d5c12c2094",
+      "resources": 467,
+      "bytes": 117617593,
+      "selected_nodes": [
+        "3e7b3ae54d9753a7b2ff43d5c12c2094"
+      ],
+      "catalog_version": 2
+    },
+    {
+      "channel": "Khan Academy (Français)",
+      "channel_id": "878ec2e6f88c5c268b1be6f202833cd4",
+      "resources": 3843,
+      "bytes": 6447652043,
+      "selected_nodes": [
+        "2cd80629674b590abf61c037d9a3c747",
+        "55a292315dba5f41976c0cd53355c5d5",
+        "d3302f64f8ce587c8ff738cc8d389626",
+        "284061e2b0335f8287d3d2486f654e96",
+        "26bf48c7df7b55b5bc828a9c94bd3417",
+        "71f5db0ea88a5bf8bed59895f8ab78e8",
+        "d607d882267f5c35a478084450d68690"
+      ],
+      "catalog_version": 16
+    },
+    {
+      "channel": "Blockly Games",
+      "channel_id": "e409b964366a59219c148f2aaa741f43",
+      "resources": 8,
+      "bytes": 5543359,
+      "selected_nodes": [
+        "06904d18fee052d283268cae05f63ba2"
+      ],
+      "catalog_version": 10
+    }
+  ]
+}

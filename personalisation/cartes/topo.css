@@ -1,0 +1,38 @@
+.nomad-topo-control{box-sizing:border-box;max-inline-size:min(15rem,calc(100vw - 2rem));padding:.45rem .65rem;background:#fff;color:#26352b;border:1px solid #d3d9d3;border-radius:.5rem;box-shadow:0 2px 9px #0002;font:13px/1.4 system-ui,sans-serif}
+.nomad-topo-control details{margin:0}.nomad-topo-control summary{cursor:pointer;font-weight:650;min-block-size:32px;display:list-item;align-content:center}
+.nomad-topo-control label{display:flex;align-items:center;gap:.55rem;min-block-size:44px;cursor:pointer;white-space:normal}
+.nomad-topo-control input{accent-color:#476b47;inline-size:1.15em;block-size:1.15em;flex:0 0 auto;margin:0}
+.nomad-topo-control input:focus-visible,.nomad-topo-control summary:focus-visible{outline:2px solid #476b47;outline-offset:3px}
+.nomad-topo-control p{margin:.1rem 0 .25rem;font-size:11px;color:#556155;max-inline-size:23ch}
+.nomad-topo-control [role=status][data-error=true]{color:#9f2525}
+[data-theme=dark] .nomad-topo-control{background:#202b24;color:#edf1ed;border-color:#526052}
+[data-theme=dark] .nomad-topo-control p{color:#bdc9bd}
+[data-theme=dark] .nomad-topo-control input{accent-color:#9bbb83}
+[data-theme=dark] .nomad-topo-control [role=status][data-error=true]{color:#ffb2a5}
+@media(pointer:coarse){.nomad-topo-control summary{min-block-size:44px}}
+@media(forced-colors:active){.nomad-topo-control{border:1px solid CanvasText}.nomad-topo-control :focus-visible{outline-color:Highlight}}
+
+.nomad-topo-control{max-inline-size:min(18rem,calc(100vw - 2rem));max-block-size:65vh;max-block-size:65dvh;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.nomad-topo-control>details>summary{min-block-size:44px}
+.nomad-outdoor-settings{border-block-start:1px solid #d3d9d3;margin-block-start:.35rem;padding-block-start:.25rem}
+.nomad-outdoor-settings details{margin-inline-start:.25rem}
+.nomad-outdoor-settings details>summary{font-size:12px;min-block-size:44px;font-weight:500}
+.nomad-topo-control .nomad-outdoor-categories label{font-size:12px}
+.nomad-slope-legend ul{display:grid;grid-template-columns:1fr 1fr;gap:.3rem .5rem;list-style:none;margin:.1rem 0 .6rem;padding:0;font-size:11px}
+.nomad-slope-legend li{display:flex;align-items:center;gap:.35rem}
+.nomad-slope-swatch{display:inline-block;inline-size:1rem;block-size:.75rem;border:1px solid #6b6b6b;background:var(--slope-color);flex:none}
+.nomad-topo-control .nomad-route-legend{max-inline-size:35ch;line-height:1.6}
+.nomad-outdoor-popup{font:13px/1.45 system-ui,sans-serif;color:#26352b;overflow-wrap:anywhere}
+.nomad-outdoor-popup h3{font-size:14px;margin:0 0 .4rem;font-weight:650}
+.nomad-outdoor-popup p{margin:.2rem 0}
+[data-theme=dark] .nomad-outdoor-settings{border-color:#526052}
+@media(forced-colors:active){.nomad-slope-swatch{forced-color-adjust:none}}
+
+.nomad-outdoor-add-pin{display:block;margin-block-start:.65rem;padding:.55rem .7rem;min-block-size:44px;border:1px solid #476b47;border-radius:.35rem;background:#fff;color:#26352b;font:inherit;cursor:pointer}
+.nomad-outdoor-add-pin:focus-visible{outline:2px solid #476b47;outline-offset:2px}
+
+.nomad-hydro-settings{border-block-start:1px solid #d3d9d3;margin-block-start:.35rem;padding-block-start:.25rem}.nomad-topo-control .nomad-hydro-settings p{max-inline-size:35ch;line-height:1.6}[data-theme=dark] .nomad-hydro-settings{border-color:#526052}
+
+.nomad-nature-settings{border-block-start:1px solid #d3d9d3;margin-block-start:.35rem;padding-block-start:.25rem}.nomad-nature-legend>summary{min-block-size:44px;font-size:12px;font-weight:500}.nomad-nature-classes{list-style:none;padding:0;margin:0 0 .5rem;font-size:11px}.nomad-nature-classes li{display:flex;align-items:center;gap:.4rem;margin-block:.3rem}.nomad-nature-swatch{inline-size:1rem;block-size:.75rem;border:1px solid #777;flex:none}.nomad-topo-control .nomad-nature-settings p{max-inline-size:35ch;line-height:1.5}.nomad-outdoor-popup h4{font-size:13px;margin:.5rem 0 .1rem}[data-theme=dark] .nomad-nature-settings{border-color:#526052}@media(forced-colors:active){.nomad-nature-swatch{forced-color-adjust:none}}
+
+.nomad-nature-popup{max-block-size:50vh;max-block-size:50dvh;overflow-y:auto;overscroll-behavior:contain}.nomad-nature-popup:focus-visible{outline:2px solid #476b47;outline-offset:2px}

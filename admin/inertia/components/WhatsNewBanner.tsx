@@ -16,13 +16,13 @@ import Alert from '~/components/Alert'
  */
 const WHATS_NEW = {
   version: '1.34',
-  title: "What's new in v1.34",
+  title: 'Nouveautés de la version 1.34',
   highlights: [
-    'Creator Packs - install curated video packs from your favorite creators and watch them fully offline.',
-    'Medication Reference - offline FDA drug-label lookup for quick, reliable medication information.',
-    'Benchmark Score v2 - a rebuilt scoring model, with live telemetry while the test runs and your score revealed at the end.',
-    'NOMAD.md - give your AI assistant standing instructions it follows in every conversation.',
-    'Knowledge Base collections - group what the assistant searches by subject, so answers stay on topic.',
+    'Collections de créateurs : installez des sélections de vidéos et regardez-les entièrement hors ligne.',
+    'Références sur les médicaments : consultez les notices FDA hors ligne.',
+    'Score v2 : un nouveau calcul du score, avec suivi du test de performances en direct.',
+    'NOMAD.md : définissez les consignes permanentes de votre assistant IA.',
+    'Collections de connaissances : regroupez les documents par sujet pour guider les recherches de l’assistant.',
   ],
 }
 
@@ -72,7 +72,7 @@ export default function WhatsNewBanner() {
         onDismiss={handleDismiss}
         buttonProps={{
           variant: 'primary',
-          children: 'See release notes',
+          children: 'Voir les notes de version',
           icon: 'IconBook',
           onClick: () => router.visit('/docs/release-notes'),
         }}

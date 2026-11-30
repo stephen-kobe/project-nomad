@@ -22,7 +22,7 @@ export const LINK_TILE_COLORS = [
   {
     id: 'green',
     swatch: 'bg-desert-green',
-    label: 'Green',
+    label: 'Vert',
     border: 'border-desert-green/70',
     bg: 'bg-desert-green/10',
     marker: 'text-desert-green',
@@ -46,7 +46,7 @@ export const LINK_TILE_COLORS = [
   {
     id: 'red',
     swatch: 'bg-desert-red',
-    label: 'Red',
+    label: 'Rouge',
     border: 'border-desert-red/70',
     bg: 'bg-desert-red/10',
     marker: 'text-desert-red',
@@ -54,7 +54,7 @@ export const LINK_TILE_COLORS = [
   {
     id: 'sand',
     swatch: 'bg-desert-sand',
-    label: 'Sand',
+    label: 'Sable',
     border: 'border-desert-sand/70',
     bg: 'bg-desert-sand/20',
     marker: 'text-desert-stone-dark',
@@ -62,7 +62,7 @@ export const LINK_TILE_COLORS = [
   {
     id: 'stone',
     swatch: 'bg-desert-stone',
-    label: 'Stone',
+    label: 'Pierre',
     border: 'border-desert-stone/70',
     bg: 'bg-desert-stone/10',
     marker: 'text-desert-stone-dark',

@@ -1,3 +1,5 @@
+> **Version personnalisée française :** [installation, migration hors ligne et suivi des travaux](personalisation/README.fr.md).
+
 <div align="center">
 <img src="admin/public/nomad-primary.svg" width="200" alt="Project NOMAD"/>
 

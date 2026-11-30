@@ -77,8 +77,8 @@ export default function LinkTileModal({
     if (!result?.success) {
       showError(
         isEdit
-          ? 'Failed to save this link.'
-          : 'Failed to add this link. A link with that name may already exist.'
+          ? 'Impossible d’enregistrer ce raccourci.'
+          : 'Impossible d’ajouter ce raccourci. Un raccourci portant ce nom existe peut-être déjà.'
       )
       return
     }
@@ -87,28 +87,28 @@ export default function LinkTileModal({
 
   return (
     <StyledModal
-      title={isEdit ? 'Edit Link' : 'Add a Link'}
+      title={isEdit ? 'Modifier le raccourci' : 'Ajouter un raccourci'}
       open={open}
       onCancel={onClose}
       onClose={onClose}
-      cancelText="Cancel"
+      cancelText="Annuler"
       onConfirm={handleSave}
       confirmVariant="primary"
-      confirmText={isEdit ? 'Save' : 'Add Link'}
+      confirmText={isEdit ? 'Enregistrer' : 'Ajouter'}
       confirmIcon="IconCheck"
       confirmLoading={submitting}
       confirmDisabled={!canSave}
     >
       <div className="space-y-4 text-sm">
         <p className="text-text-muted">
-          Add a shortcut to something you already run, on this machine or anywhere else on your
-          network. NOMAD does not manage it, it just puts a button on your dashboard.
+          Ajoutez un accès direct à un service déjà disponible sur cette machine ou sur votre
+          réseau. NOMAD ajoute un bouton au tableau de bord, sans gérer ce service.
         </p>
 
         <Input
           name="linkName"
-          label="Name"
-          placeholder="Living room NAS"
+          label="Nom"
+          placeholder="NAS du salon"
           value={name}
           onChange={(e) => setName(e.target.value)}
           maxLength={60}
@@ -117,7 +117,7 @@ export default function LinkTileModal({
         <div>
           <Input
             name="linkUrl"
-            label="URL"
+            label="Adresse URL"
             placeholder="192.168.1.50:8080"
             value={url}
             onChange={(e) => setUrl(e.target.value)}
@@ -125,13 +125,13 @@ export default function LinkTileModal({
           />
           {urlInvalid ? (
             <p className="mt-1.5 text-xs text-red-500">
-              Enter a valid URL, for example 192.168.1.50:8080 or https://nas.local.
+              Saisissez une adresse valide, par exemple 192.168.1.50:8080 ou https://nas.local.
             </p>
           ) : (
             <p className="mt-1.5 text-xs text-text-muted">
-              Opens as:{' '}
+              Adresse utilisée :{' '}
               <span className="font-mono break-all text-text-primary">
-                {normalized || 'not set yet'}
+                {normalized || 'non renseignée'}
               </span>
             </p>
           )}
@@ -139,8 +139,8 @@ export default function LinkTileModal({
 
         <Input
           name="linkDescription"
-          label="Description (optional)"
-          placeholder="Photos and backups"
+          label="Description facultative"
+          placeholder="Photos et sauvegardes"
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           maxLength={200}
@@ -148,7 +148,7 @@ export default function LinkTileModal({
 
         <div>
           <p className="mb-1.5 flex items-center gap-2 font-medium text-text-primary">
-            Icon
+            Icône
             <span className="text-text-secondary">
               <DynamicIcon icon={icon as DynamicIconName} className="!size-5" />
             </span>
@@ -157,7 +157,7 @@ export default function LinkTileModal({
         </div>
 
         <div>
-          <p className="mb-1.5 font-medium text-text-primary">Color</p>
+          <p className="mb-1.5 font-medium text-text-primary">Couleur</p>
           <div className="flex items-center gap-2">
             {LINK_TILE_COLORS.map((option) => (
               <button
@@ -176,8 +176,8 @@ export default function LinkTileModal({
             ))}
           </div>
           <p className="mt-1.5 text-xs text-text-muted">
-            Links stay outlined rather than filled whichever color you pick, so they
-            are distinguishable from apps NOMAD manages.
+            Les raccourcis ont une bordure en pointillés pour les distinguer des applications gérées
+            par NOMAD.
           </p>
         </div>
       </div>

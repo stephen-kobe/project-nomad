@@ -1,0 +1,58 @@
+[
+  {
+    "name": "wikipedia_fr_all_mini_2026-11.zim",
+    "title": "Wikipédia",
+    "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fr_all_mini_2026-11.zim",
+    "size_bytes": 5669741696,
+    "sha256": "d8532260004875b298617509bc1f08ce89b6f635fdef028fa748553db5a69e11"
+  },
+  {
+    "name": "wikipedia_fr_medicine_maxi_2026-10.zim",
+    "title": "Encyclopédie médicale WikiMed",
+    "url": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fr_medicine_maxi_2026-10.zim",
+    "size_bytes": 864254351,
+    "sha256": "f5b71d4b057cddf1f66130658bf922292ca5cf25c40e589fa6cdee7cddf091d4"
+  },
+  {
+    "name": "gutenberg_fr_all_2026-11a.zim",
+    "title": "Projet Bibliothèque Gutenberg",
+    "url": "https://lb.download.kiwix.org/zim/books/gutenberg_fr_all_2026-11a.zim",
+    "size_bytes": 8446413730,
+    "sha256": "354a505d6bb934c3df4796d0e92a54aa581f7909a796509662966ff611837895"
+  },
+  {
+    "name": "ifixit_fr_all_2026-03.zim",
+    "title": "iFixit en Français",
+    "url": "https://lb.download.kiwix.org/zim/ifixit/ifixit_fr_all_2026-03.zim",
+    "size_bytes": 3652280723,
+    "sha256": "f49e4fec388a61b95b8c6738421d51f9716030fd34bd6683fc55be8d6e490da7"
+  },
+  {
+    "name": "cuisinelibre.org_fr_all_2026-08.zim",
+    "title": "Cuisine libre",
+    "size_bytes": 255952380,
+    "sha256": "01fe411fc5fdb40ffc532be5bc79c7382c1b779e7f57750577a254438f417767",
+    "url": "https://lb.download.kiwix.org/zim/other/cuisinelibre.org_fr_all_2026-08.zim"
+  },
+  {
+    "name": "wikibooks_fr_all_maxi_2026-10.zim",
+    "title": "Wikilivres",
+    "size_bytes": 1151934271,
+    "sha256": "55443b4673668168d19e770df124f955e94e6ee6621ae3742b9bd718ee5c739f",
+    "url": "https://lb.download.kiwix.org/zim/wikibooks/wikibooks_fr_all_maxi_2026-10.zim"
+  },
+  {
+    "name": "wikiversity_fr_all_maxi_2026-11.zim",
+    "title": "Wikiversité",
+    "size_bytes": 305216952,
+    "sha256": "5066f32d8bd39fa9feaac5b98a7b2e2f59c6d9609587d8271e9e049686b2a263",
+    "url": "https://lb.download.kiwix.org/zim/wikiversity/wikiversity_fr_all_maxi_2026-11.zim"
+  },
+  {
+    "name": "doc.ubuntu-fr.org_fr_all_2026-05.zim",
+    "title": "Documentation ubuntu-fr",
+    "size_bytes": 1343203060,
+    "sha256": "52cae45e1ac5b0cd08b6e7384f81ffb5d2e51dec0c6eae9d6d6de65a913d959f",
+    "url": "https://lb.download.kiwix.org/zim/other/doc.ubuntu-fr.org_fr_all_2026-05.zim"
+  }
+]

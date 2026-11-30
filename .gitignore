@@ -76,3 +76,18 @@ admin/storage
 # Python bytecode (install/nomad-translate helper scripts)
 __pycache__/
 *.pyc
+
+# Données et sauvegardes privées du profil français
+/personalisation/.etat/
+/personalisation/.venv/
+*.nomad-backup
+/exports/
+/storage/
+/mysql/
+/redis/
+**/.nomad-admin-credentials.json
+**/*credentials*.local.json
+*.zim
+*.pmtiles
+*.mbtiles
+*.sqlite3

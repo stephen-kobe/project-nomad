@@ -1,0 +1,993 @@
+{
+  "scope": "France métropolitaine et Corse (96 départements)",
+  "preparedAtUTC": "2026-11-29T15:48:33.335502+00:00",
+  "landcover": {
+    "producer": "IGN",
+    "product": "OCS GE 2.0 — Couverture du sol (CS)",
+    "resolutionMeters": 10,
+    "method": "Rastérisation des centres de pixels dans une grille commune EPSG:2154 de 10 m ; classes catégorielles, rééchantillonnage au plus proche voisin ; valeurs 0 transparentes. Les formations herbacées incluent cultures et prairies. Les usages US ne constituent pas une couche séparée.",
+    "displayZooms": [
+      0,
+      15
+    ],
+    "nativeRasterMaxZoom": 13,
+    "tileSize": 512,
+    "classes": [
+      {
+        "value": 1,
+        "code": "CS1.1.1.1",
+        "label": "Zones bâties",
+        "color": [
+          255,
+          55,
+          122,
+          255
+        ]
+      },
+      {
+        "value": 2,
+        "code": "CS1.1.1.2",
+        "label": "Zones non bâties",
+        "color": [
+          255,
+          145,
+          145,
+          255
+        ]
+      },
+      {
+        "value": 3,
+        "code": "CS1.1.2.1",
+        "label": "Zones à matériaux minéraux",
+        "color": [
+          255,
+          255,
+          153,
+          255
+        ]
+      },
+      {
+        "value": 4,
+        "code": "CS1.1.2.2",
+        "label": "Zones à autres matériaux composites",
+        "color": [
+          166,
+          77,
+          0,
+          255
+        ]
+      },
+      {
+        "value": 5,
+        "code": "CS1.2.1",
+        "label": "Sols nus",
+        "color": [
+          204,
+          204,
+          204,
+          255
+        ]
+      },
+      {
+        "value": 6,
+        "code": "CS1.2.2",
+        "label": "Surfaces d'eau",
+        "color": [
+          0,
+          204,
+          242,
+          255
+        ]
+      },
+      {
+        "value": 7,
+        "code": "CS1.2.3",
+        "label": "Névés et glaciers",
+        "color": [
+          166,
+          230,
+          204,
+          255
+        ]
+      },
+      {
+        "value": 8,
+        "code": "CS2.1.1.1",
+        "label": "Peuplements de feuillus",
+        "color": [
+          128,
+          255,
+          0,
+          255
+        ]
+      },
+      {
+        "value": 9,
+        "code": "CS2.1.1.2",
+        "label": "Peuplements de conifères",
+        "color": [
+          0,
+          166,
+          0,
+          255
+        ]
+      },
+      {
+        "value": 10,
+        "code": "CS2.1.1.3",
+        "label": "Peuplements mixtes",
+        "color": [
+          128,
+          190,
+          0,
+          255
+        ]
+      },
+      {
+        "value": 11,
+        "code": "CS2.1.2",
+        "label": "Formations arbustives et sous-arbrisseaux",
+        "color": [
+          166,
+          255,
+          128,
+          255
+        ]
+      },
+      {
+        "value": 12,
+        "code": "CS2.1.3",
+        "label": "Autres formations ligneuses",
+        "color": [
+          230,
+          128,
+          0,
+          255
+        ]
+      },
+      {
+        "value": 13,
+        "code": "CS2.2.1",
+        "label": "Formations herbacées",
+        "color": [
+          204,
+          242,
+          77,
+          255
+        ]
+      },
+      {
+        "value": 14,
+        "code": "CS2.2.2",
+        "label": "Autres formations non ligneuses",
+        "color": [
+          204,
+          255,
+          204,
+          255
+        ]
+      }
+    ],
+    "sourceFeatures": 29728562,
+    "transparentWaterSamples": [],
+    "transparentWaterNote": "Les éventuels points sans classification OCS qui sont couverts par un polygone d’eau de BD TOPAGE 2026 restent transparents. La couche hydrographique locale existante assure leur affichage ; aucun reclassement n’est inventé.",
+    "departments": [
+      {
+        "department": "2A",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D02A_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D02A_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D02A_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D02A_2024-01-01",
+        "bytes": 80362844,
+        "sha256": "cac3b1a9eddb2be8422c02c56be0916aa62e4b9a5f0d29aa42be7354a0bbf779"
+      },
+      {
+        "department": "2B",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D02B_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D02B_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D02B_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D02B_2024-01-01",
+        "bytes": 89497042,
+        "sha256": "e3e509a370dac5392d9d40a53e25636f17da0cd8d39b8b2b0fe933f40ee47e80"
+      },
+      {
+        "department": "01",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D001_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D001_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D001_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D001_2024-01-01",
+        "bytes": 136529782,
+        "sha256": "d55598f377fc5efc6c16eaaf75f51ba73b59eda0e6fdf543822757c3f0033030"
+      },
+      {
+        "department": "02",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D002_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D002_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D002_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D002_2024-01-01",
+        "bytes": 97178791,
+        "sha256": "8f803d3b7bf597df7b8acd86ffb4ef5b3560827cc1b8e026333b8832793c93d0"
+      },
+      {
+        "department": "03",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D003_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D003_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D003_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D003_2022-01-01",
+        "bytes": 134577422,
+        "sha256": "4cfd391e80a337eff11d58e925b12c479c53075ad3cd944b0aa4bdaac07d2c73"
+      },
+      {
+        "department": "04",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D004_2021-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D004_2021-01-01/OCS-GE_2-0__GPKG_LAMB93_D004_2021-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D004_2021-01-01",
+        "bytes": 185732596,
+        "sha256": "d1ef9af5d8813b4529a12109b2138288484d9fe1b4d496f1da1e4625391fbff0"
+      },
+      {
+        "department": "05",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D005_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D005_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D005_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D005_2022-01-01",
+        "bytes": 174972994,
+        "sha256": "1b012c6058e003574e6a566cc2feb7085a52798be37f6f518898173fb8f648a7"
+      },
+      {
+        "department": "06",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D006_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D006_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D006_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D006_2023-01-01",
+        "bytes": 184930443,
+        "sha256": "4728d70cdf4dbeec2a876cee4a2a575cff6a88ba88bd0b41e96c68c0205be96a"
+      },
+      {
+        "department": "07",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D007_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D007_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D007_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D007_2023-01-01",
+        "bytes": 153254437,
+        "sha256": "3ec5739c19d7a2a1715e7b74676327a37663e139df0fb5e0a0da15b65eca7eee"
+      },
+      {
+        "department": "08",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D008_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D008_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D008_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D008_2022-01-01",
+        "bytes": 60551914,
+        "sha256": "a41722fcc9dae9fec98a2f50c2b0b7c8bde920bd5e0a8f4d45c33d4cd8778373"
+      },
+      {
+        "department": "09",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D009_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D009_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D009_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D009_2025-01-01",
+        "bytes": 111615770,
+        "sha256": "95d15fd6483ce6b77e3f40162680ad26c989e20bd0c29fc8c82a392dab0de529"
+      },
+      {
+        "department": "10",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D010_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D010_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D010_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D010_2025-01-01",
+        "bytes": 70835343,
+        "sha256": "497d2f96cb4de828a5a4a4e949aef2452fe1fd90d7face18c41f404e19924d49"
+      },
+      {
+        "department": "11",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D011_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D011_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D011_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D011_2024-01-01",
+        "bytes": 133010869,
+        "sha256": "6019f0cd3125950beccfb59ac4220182f8e8682a9139f0ea95177f1d87cf7c8a"
+      },
+      {
+        "department": "12",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D012_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D012_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D012_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D012_2022-01-01",
+        "bytes": 204503929,
+        "sha256": "4f25929e8fa3c03ba34961b915c1ca0cfd6b5fdc1dd8f189e0df942a39a8bf6e"
+      },
+      {
+        "department": "13",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D013_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D013_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D013_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D013_2023-01-01",
+        "bytes": 204574196,
+        "sha256": "653164e21d7ba82d5372a1ad162da15f9ba396da55e63b6e89742dccc476fb57"
+      },
+      {
+        "department": "14",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D014_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D014_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D014_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D014_2023-01-01",
+        "bytes": 138290682,
+        "sha256": "f1da3c0c5978988c536c5acb5c9173e519d1271bd88ee45cbcea1f54991d7cac"
+      },
+      {
+        "department": "15",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D015_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D015_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D015_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D015_2022-01-01",
+        "bytes": 113034837,
+        "sha256": "6522ec1fda62e514b0e6bed01b3cee02f1b6440d3d92e05d34168edb5c3ea0c8"
+      },
+      {
+        "department": "16",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D016_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D016_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D016_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D016_2023-01-01",
+        "bytes": 130820564,
+        "sha256": "46f3a232f98737a36fcf574209ca864d68f93a1edc48bc18796be580cb8a331a"
+      },
+      {
+        "department": "17",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D017_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D017_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D017_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D017_2024-01-01",
+        "bytes": 140734189,
+        "sha256": "249159c12233f37c9e6d14f33862c9924f87f1d0308011a7ac3545b09ed572e8"
+      },
+      {
+        "department": "18",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D018_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D018_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D018_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D018_2023-01-01",
+        "bytes": 98813279,
+        "sha256": "60c3f52489357dd5a58514908d956a66fd0816c96a4a7bb29efb37a5ea0528ad"
+      },
+      {
+        "department": "19",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D019_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D019_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D019_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D019_2023-01-01",
+        "bytes": 159385008,
+        "sha256": "69f28bb6d1c483f0dfb8cfd3c4b9416a242c4e814d549a51c6a7b26d8d476fca"
+      },
+      {
+        "department": "21",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D021_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D021_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D021_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D021_2023-01-01",
+        "bytes": 111947956,
+        "sha256": "37afe70abf9c61b93c1c5eb3c749593060fea565dc5b8cbe167fea4309d2914f"
+      },
+      {
+        "department": "22",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D022_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D022_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D022_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D022_2025-01-01",
+        "bytes": 212527610,
+        "sha256": "9231cb39b920f71a2dd3b6f49dc9fb411eb472f56c9338f65daa9e62d2309da0"
+      },
+      {
+        "department": "23",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D023_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D023_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D023_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D023_2023-01-01",
+        "bytes": 131441319,
+        "sha256": "f9330835ef7411b0d35a14860e223506d8b4efec46d36dabf4b24aebe6ed46d9"
+      },
+      {
+        "department": "24",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D024_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D024_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D024_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D024_2024-01-01",
+        "bytes": 251591752,
+        "sha256": "71a6a2bb7d22d46b81be72993c8eebf08b1b638f729fcce50506459b56b855bd"
+      },
+      {
+        "department": "25",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D025_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D025_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D025_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D025_2023-01-01",
+        "bytes": 107032547,
+        "sha256": "366498900853d00e86a3fa07d1a207aa5bfc2c9f1b2cb08dfd36457a42d869a1"
+      },
+      {
+        "department": "26",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D026_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D026_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D026_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D026_2023-01-01",
+        "bytes": 196306924,
+        "sha256": "d74a6db3d4c0fd65737e73a5a7a0eead7f230a7ca55854c189fd4a258e571067"
+      },
+      {
+        "department": "27",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D027_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D027_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D027_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D027_2022-01-01",
+        "bytes": 130095570,
+        "sha256": "86d7943f5763bfd860ebd92e1f8af6fa940600a4a6619c4c0dc306fc880ba1a4"
+      },
+      {
+        "department": "28",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D028_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D028_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D028_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D028_2023-01-01",
+        "bytes": 75717301,
+        "sha256": "30fce4ea0f89880bb5717cbe7811db7917654b55cfaa807132331ed225b140c4"
+      },
+      {
+        "department": "29",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D029_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D029_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D029_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D029_2024-01-01",
+        "bytes": 237070177,
+        "sha256": "0cf054e8c9a9ab37e07d84f58adeb42b0538d8eabf60a552a39fbe6dbf155014"
+      },
+      {
+        "department": "30",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D030_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D030_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D030_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D030_2024-01-01",
+        "bytes": 157389070,
+        "sha256": "21b5abc96e54217be627d58e7d7d12718da6573fbc5146fb192a2ff0cf5317e8"
+      },
+      {
+        "department": "31",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D031_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D031_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D031_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D031_2022-01-01",
+        "bytes": 186709516,
+        "sha256": "1d496e4927a576fa1c0d80ba4c8de946d4e69e9d622184fdb3269ee006940be8"
+      },
+      {
+        "department": "32",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D032_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D032_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D032_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D032_2025-01-01",
+        "bytes": 94601587,
+        "sha256": "f953f83419c1bf73c4e53c813970846ba0aad096bfec9a85f702b434f9d2b997"
+      },
+      {
+        "department": "33",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D033_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D033_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D033_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D033_2024-01-01",
+        "bytes": 230791123,
+        "sha256": "81f0a0c40a5fea4c5141461c0ce8329be82204c5754f111bb0868014fed8074e"
+      },
+      {
+        "department": "34",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D034_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D034_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D034_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D034_2024-01-01",
+        "bytes": 165501624,
+        "sha256": "7565dd30966b92d7556e540ee84db6571db5c0ca5cc20fcbd8bb93a183ed150e"
+      },
+      {
+        "department": "35",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D035_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D035_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D035_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D035_2023-01-01",
+        "bytes": 212981138,
+        "sha256": "409a1c3eee789ac4f41aef7512b2ffbe6e7755991845f63dc719ac5873b8cb93"
+      },
+      {
+        "department": "36",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D036_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D036_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D036_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D036_2023-01-01",
+        "bytes": 103994200,
+        "sha256": "0a7484669679798556acc4b02b9192e4e93052d5fd76c7ce21f15ad02e6593c7"
+      },
+      {
+        "department": "37",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D037_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D037_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D037_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D037_2025-01-01",
+        "bytes": 116922255,
+        "sha256": "ab272a9610e14cf45bb795aa82d09913debea9ce91dba9c36fe95d711a8a7acb"
+      },
+      {
+        "department": "38",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D038_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D038_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D038_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D038_2024-01-01",
+        "bytes": 162885459,
+        "sha256": "448150ef7025b2b79f52dc827f766069e8434dc5ef1004db817b80c0ef6085c7"
+      },
+      {
+        "department": "39",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D039_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D039_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D039_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D039_2023-01-01",
+        "bytes": 88718594,
+        "sha256": "bad72687338452310bf5f8b64aed18063034558ac01a0036fb5e870c29adb35a"
+      },
+      {
+        "department": "40",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D040_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D040_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D040_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D040_2024-01-01",
+        "bytes": 107432950,
+        "sha256": "fd35121afdb47eb56258824e076a8a42e417690cec360fb300ad01e49b72b15e"
+      },
+      {
+        "department": "41",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D041_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D041_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D041_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D041_2023-01-01",
+        "bytes": 106409742,
+        "sha256": "fcb6ad8cb691885e2c8f7aabbb6165fb1cc743ad485f4510bd92acae7fdbbd1e"
+      },
+      {
+        "department": "42",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D042_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D042_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D042_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D042_2022-01-01",
+        "bytes": 133236773,
+        "sha256": "abbe15507ca9fbca04a32eb74527968fdaa67ba4136b800b37ebd85d76e942a0"
+      },
+      {
+        "department": "43",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D043_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D043_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D043_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D043_2022-01-01",
+        "bytes": 116238302,
+        "sha256": "9fcd92a4a03577621344419a3d9eef613fecc7c800b6ea0a6f599c3de98b6390"
+      },
+      {
+        "department": "44",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D044_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D044_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D044_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D044_2022-01-01",
+        "bytes": 209765092,
+        "sha256": "b4c6140f765f76a1afa3ac480ae387695821238ffe63186c872a994a9da6605d"
+      },
+      {
+        "department": "45",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D045_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D045_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D045_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D045_2023-01-01",
+        "bytes": 119189926,
+        "sha256": "f02101574d4df7f365c54aa717fb60d33350a4416b244609691f77f53baad24e"
+      },
+      {
+        "department": "46",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D046_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D046_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D046_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D046_2025-01-01",
+        "bytes": 155365361,
+        "sha256": "15e78eb0028c04f8e359f56ddd9b105854fe823e25f1a2e4da5328e6013cde41"
+      },
+      {
+        "department": "47",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D047_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D047_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D047_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D047_2024-01-01",
+        "bytes": 125877227,
+        "sha256": "4998ffe1e0a20a035845ce31070dfc205e6bd7409e2144378477a580cbd43463"
+      },
+      {
+        "department": "48",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D048_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D048_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D048_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D048_2025-01-01",
+        "bytes": 92041129,
+        "sha256": "89aaa0f5a8f06ce4d176a2a06174ea83701580a98fbc86588242cca04e871f4e"
+      },
+      {
+        "department": "49",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D049_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D049_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D049_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D049_2022-01-01",
+        "bytes": 183885306,
+        "sha256": "e8ab0a6af3221d88b8aef8036e91d326cd29598511c1537ba8ad8799e200be51"
+      },
+      {
+        "department": "50",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D050_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D050_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D050_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D050_2022-01-01",
+        "bytes": 167136729,
+        "sha256": "30d1264aaeb0a6656fbc78b808cb9d83c51cc6c5925e86fd10dc00df15817cef"
+      },
+      {
+        "department": "51",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D051_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D051_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D051_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D051_2022-01-01",
+        "bytes": 84935461,
+        "sha256": "9d52dbe894438adad2d19e6f8264c047bb35cc9585a2910a326416f7300e220d"
+      },
+      {
+        "department": "52",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D052_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D052_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D052_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D052_2022-01-01",
+        "bytes": 62964148,
+        "sha256": "1272c4e13b0b715901849c182b6ec2cede20789d500cf62571d64b86cfcb7163"
+      },
+      {
+        "department": "53",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D053_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D053_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D053_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D053_2022-01-01",
+        "bytes": 103566575,
+        "sha256": "cdd3a67bc6732bf8ea24c322151349b7a9c7eaad2bb3a1db9a2d677451e24e83"
+      },
+      {
+        "department": "54",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D054_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D054_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D054_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D054_2025-01-01",
+        "bytes": 85433624,
+        "sha256": "28321f7d055b2c1cd9c091bf6a812777176e697761fae0db89f7a88201083440"
+      },
+      {
+        "department": "55",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D055_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D055_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D055_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D055_2025-01-01",
+        "bytes": 56738070,
+        "sha256": "a253df99348ef6a99949305671fb146b49078b2f65dbf65431e274a70bf5d65f"
+      },
+      {
+        "department": "56",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D056_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D056_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D056_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D056_2024-01-01",
+        "bytes": 214231804,
+        "sha256": "e57d3fe10fd49b786209fb3f633eb499ce47363eeef578f481ca92d9775621f4"
+      },
+      {
+        "department": "57",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D057_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D057_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D057_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D057_2025-01-01",
+        "bytes": 125680972,
+        "sha256": "ca63da36e849730646e199cb72d037618d7f2c2df559dc7f2aefef16ac2edc68"
+      },
+      {
+        "department": "58",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D058_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D058_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D058_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D058_2023-01-01",
+        "bytes": 94180880,
+        "sha256": "4a79f5d1bb694b9bc83d777ba8586cda96ae08bf75d9259106721b64072cdf4c"
+      },
+      {
+        "department": "59",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D059_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D059_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D059_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D059_2025-01-01",
+        "bytes": 153984529,
+        "sha256": "09c7639c450c65f12a6eb6e27009742919240a8ba599b8ad42736e7b759a3ce8"
+      },
+      {
+        "department": "60",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D060_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D060_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D060_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D060_2024-01-01",
+        "bytes": 90433486,
+        "sha256": "e42df7d6b431671fca2663a6a51a81fb905880b54c80c63ccbfd14c34317464d"
+      },
+      {
+        "department": "61",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D061_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D061_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D061_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D061_2023-01-01",
+        "bytes": 121514089,
+        "sha256": "6a42d5a46063baa57f21e5dac2f708754601edfe96d04bebf2364ca975eaec86"
+      },
+      {
+        "department": "62",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D062_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D062_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D062_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D062_2024-01-01",
+        "bytes": 146615934,
+        "sha256": "1a32c4c5ee95f3e4647cdd4d786da3f96cf9e760f4542907871aa635f2c9652c"
+      },
+      {
+        "department": "63",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D063_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D063_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D063_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D063_2022-01-01",
+        "bytes": 214010782,
+        "sha256": "bc2deef6619cd9bf05d7dea764b4bcaa7e49e540f2db89dd57bc7b3fe0619fdd"
+      },
+      {
+        "department": "64",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D064_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D064_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D064_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D064_2024-01-01",
+        "bytes": 201961229,
+        "sha256": "17eaccc0de73def7dfab39f7173e0c2af8e8914de3aca0cacb11ae728d625d48"
+      },
+      {
+        "department": "65",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D065_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D065_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D065_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D065_2022-01-01",
+        "bytes": 121721999,
+        "sha256": "3a353f2ac3d1b0a63e8f2217f907fe6ca672d0a5bc4a02a7091238f72be0c61d"
+      },
+      {
+        "department": "66",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D066_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D066_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D066_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D066_2024-01-01",
+        "bytes": 106458914,
+        "sha256": "74cc2c8041dabbe4180f45a4f80b0b39cf6c595b179fbe75b6455de5f32fcf43"
+      },
+      {
+        "department": "67",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D067_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D067_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D067_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D067_2024-01-01",
+        "bytes": 108726133,
+        "sha256": "c80de3a5e79f7e95204fea61fa1362c3e7f4a5201991afba35726d9171f2ed84"
+      },
+      {
+        "department": "68",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D068_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D068_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D068_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D068_2024-01-01",
+        "bytes": 75217838,
+        "sha256": "5f690dd0725f4e7d3bd7b68db7863db763c5d38a7129486a3882cdfcc4943be8"
+      },
+      {
+        "department": "69",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D069_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D069_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D069_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D069_2023-01-01",
+        "bytes": 131342745,
+        "sha256": "710ed8ff03148fa2e083fb6b5ff3ff5d84d1c34e195a67d6160787cb18700f3d"
+      },
+      {
+        "department": "70",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D070_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D070_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D070_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D070_2023-01-01",
+        "bytes": 79100067,
+        "sha256": "479462c43dd8f2db02e7712ec2eebfbe9c44d09f94c0cbbeb846021daf2838d1"
+      },
+      {
+        "department": "71",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D071_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D071_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D071_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D071_2023-01-01",
+        "bytes": 169949231,
+        "sha256": "db793782aee82dac12c878e3c70b3e4c1e42ec316f7d032c6a2a858ec4e0e2e0"
+      },
+      {
+        "department": "72",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D072_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D072_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D072_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D072_2022-01-01",
+        "bytes": 143818621,
+        "sha256": "eb8b885491516761d4e3870552ae473db82220f3e190c624cb935b4831849e30"
+      },
+      {
+        "department": "73",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D073_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D073_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D073_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D073_2022-01-01",
+        "bytes": 181173784,
+        "sha256": "1396b8398c877ee26a665955ef73f9d6c93a3ac6b02f6efe1aff921e87bed2d6"
+      },
+      {
+        "department": "74",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D074_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D074_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D074_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D074_2023-01-01",
+        "bytes": 168229130,
+        "sha256": "1b323187467212def2adfbbd1eccab4914a6d9627fb7a2253df610a8a85a7ef1"
+      },
+      {
+        "department": "75",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D075_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D075_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D075_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D075_2024-01-01",
+        "bytes": 8424994,
+        "sha256": "a938e5c7209227a1d3620417ea8a5d65beb0a60624ee7a1dc904878762b91ac4"
+      },
+      {
+        "department": "76",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D076_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D076_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D076_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D076_2022-01-01",
+        "bytes": 154114228,
+        "sha256": "1d8633707eb10f38963d4ee557be5af0098f5ecd6e1a2cab5c2de21b5631793d"
+      },
+      {
+        "department": "77",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D077_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D077_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D077_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D077_2024-01-01",
+        "bytes": 113056949,
+        "sha256": "e7f371415c07c289d98d38f9daf303499073b256ea3efcb164fdc6d1c7b2bc99"
+      },
+      {
+        "department": "78",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D078_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D078_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D078_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D078_2024-01-01",
+        "bytes": 69102089,
+        "sha256": "a1291f68a75e8cbf924a8c98be3329aac6393d2182c4eb0a17180ed20c8848d5"
+      },
+      {
+        "department": "79",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D079_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D079_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D079_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D079_2023-01-01",
+        "bytes": 117297035,
+        "sha256": "3ba0b5f1d9431f59de0463afd9c5a42a04c8378fdff1ed84285304d3d3993c2d"
+      },
+      {
+        "department": "80",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D080_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D080_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D080_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D080_2024-01-01",
+        "bytes": 90146928,
+        "sha256": "9bcb55a455af51952138ee5d0d3500cb0708ef8dd959ed15e521dd0ffd75714f"
+      },
+      {
+        "department": "81",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D081_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D081_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D081_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D081_2025-01-01",
+        "bytes": 140684989,
+        "sha256": "ac8fb6f8df442f6bd1a45574ab23ced749c91c24a149223cbd4a580143d69e6f"
+      },
+      {
+        "department": "82",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D082_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D082_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D082_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D082_2025-01-01",
+        "bytes": 99192713,
+        "sha256": "b66c391b01414921731ba1ca55abfd52940d713a25b1561b546275fbb12553e0"
+      },
+      {
+        "department": "83",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D083_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D083_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D083_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D083_2023-01-01",
+        "bytes": 218603309,
+        "sha256": "0e10c0eb2a7864df8e9cd1f8e0aa55304cc9a8eeb379280817925f0e7fbf21fc"
+      },
+      {
+        "department": "84",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D084_2021-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D084_2021-01-01/OCS-GE_2-0__GPKG_LAMB93_D084_2021-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D084_2021-01-01",
+        "bytes": 160248938,
+        "sha256": "71163c9575b4014cfd8d8e7d67b1091dfac9fe18af1ed8383a43539707c12e3a"
+      },
+      {
+        "department": "85",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D085_2022-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D085_2022-01-01/OCS-GE_2-0__GPKG_LAMB93_D085_2022-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D085_2022-01-01",
+        "bytes": 188033367,
+        "sha256": "9a3861123f82d42acbcd80e96b80689d66bcbfc77711e1cf1e6e871a4b9ac818"
+      },
+      {
+        "department": "86",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D086_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D086_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D086_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D086_2023-01-01",
+        "bytes": 123792783,
+        "sha256": "99daf7cae94e78674783d73c27c11f0da270301ae0bb4cb71cadccc068b04f8d"
+      },
+      {
+        "department": "87",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D087_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D087_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D087_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D087_2023-01-01",
+        "bytes": 151098334,
+        "sha256": "75242fb608f34cbc07a34da9a2127bced4b38691a13fd5be23eed9bbcfd17184"
+      },
+      {
+        "department": "88",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D088_2025-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D088_2025-01-01/OCS-GE_2-0__GPKG_LAMB93_D088_2025-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D088_2025-01-01",
+        "bytes": 101020529,
+        "sha256": "98487a35643ee95c6475a8e687a0ccafc5595f835bf924b6a912002edb73aa8e"
+      },
+      {
+        "department": "89",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D089_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D089_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D089_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D089_2023-01-01",
+        "bytes": 104605132,
+        "sha256": "eaad65711201f683e73e9f64549ede1acd3dab69d4669d1459a7ac94f24c3644"
+      },
+      {
+        "department": "90",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D090_2023-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D090_2023-01-01/OCS-GE_2-0__GPKG_LAMB93_D090_2023-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D090_2023-01-01",
+        "bytes": 17109928,
+        "sha256": "f83c4a0c93826fccec0f5499e5c53e05c6acc60d7285b8e6fef92a80a3ed1c72"
+      },
+      {
+        "department": "91",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D091_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D091_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D091_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D091_2024-01-01",
+        "bytes": 60335858,
+        "sha256": "5d33076167d0d31117d70af743b69022298192bc797ad5ac17893a8e24d30410"
+      },
+      {
+        "department": "92",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D092_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D092_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D092_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D092_2024-01-01",
+        "bytes": 15302974,
+        "sha256": "c585d9c0051fbb311a0bfe4969347ac6344a4647ec45d0045706827be79f635c"
+      },
+      {
+        "department": "93",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D093_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D093_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D093_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D093_2024-01-01",
+        "bytes": 18085708,
+        "sha256": "b1fb2d59ec6de3d489f934a6d549e59047818318b9c0cd0305cbc117f20b18e4"
+      },
+      {
+        "department": "94",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D094_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D094_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D094_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D094_2024-01-01",
+        "bytes": 20142107,
+        "sha256": "334bcb889bce9f527a58e454644b0ddbf1af13a1beb723b0ce3d80dc34371fdd"
+      },
+      {
+        "department": "95",
+        "delivery": "OCS-GE_2-0__GPKG_LAMB93_D095_2024-01-01",
+        "url": "https://data.geopf.fr/telechargement/download/OCSGE/OCS-GE_2-0__GPKG_LAMB93_D095_2024-01-01/OCS-GE_2-0__GPKG_LAMB93_D095_2024-01-01.7z",
+        "name": "OCS-GE_2-0__GPKG_LAMB93_D095_2024-01-01",
+        "bytes": 43829527,
+        "sha256": "acd74d8976ee1669d0fde82200bc061799a38ccdf51645cece2f888a9ab029cd"
+      }
+    ],
+    "license": "Licence Ouverte 2.0"
+  },
+  "protected": {
+    "producer": "INPN / PatriNat",
+    "delivery": "EP_2026_10_CNIG",
+    "url": "https://assets.patrinat.fr/files/donnees/ep/EP.zip",
+    "features": 10976,
+    "corseFeatures": 201,
+    "geometryRepairs": 66,
+    "license": "Licence Ouverte 2.0"
+  },
+  "natura2000": {
+    "producer": "INPN / PatriNat, flux WFS Géoplateforme",
+    "snapshotDate": "2026-11-28",
+    "featureTypes": [
+      "patrinat_sic:sic",
+      "patrinat_zps:zps"
+    ],
+    "url": "https://data.geopf.fr/wfs/ows",
+    "sicZscFeatures": 1355,
+    "zpsFeatures": 407,
+    "corseSicZscFeatures": 70,
+    "corseZpsFeatures": 22,
+    "license": "Licence Ouverte 2.0"
+  },
+  "protectionProcessing": {
+    "clipBounds": [
+      -5.8,
+      41.2,
+      10,
+      51.5
+    ],
+    "nativeVectorZooms": [
+      4,
+      15
+    ],
+    "visibleFromZoom": 6,
+    "note": "Les périmètres marins sont limités à cette emprise côtière. Les types et statuts des espaces sont conservés dans les fiches, ils ne constituent pas tous le même régime réglementaire."
+  },
+  "archives": {
+    "france-landcover.tiles": {
+      "bytes": 1102995895,
+      "sha256": "3929125d747e94ed532c2b0f556379f68aca88a18721e6f8236706e174664b6d"
+    },
+    "france-protection.tiles": {
+      "bytes": 245175508,
+      "sha256": "2c7d2ff8afcd5079495e4cab4087d3a3a9558769ffda58350841526cd6ae0427"
+    }
+  }
+}

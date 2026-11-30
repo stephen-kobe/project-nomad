@@ -1,0 +1,36 @@
+name: Vérifier le profil français
+on:
+  push:
+    paths:
+      - 'personalisation/**'
+      - 'admin/inertia/**'
+      - 'admin/constants/dashboard_fr.ts'
+      - 'admin/resources/views/inertia_layout.edge'
+      - '.github/workflows/profil-francais.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Vérifier les scripts et les manifestes
+        run: |
+          python -m unittest discover -s personalisation/tests -v
+          python -m py_compile personalisation/scripts/*.py
+          bash -n personalisation/installer.sh
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: admin/package-lock.json
+      - name: Vérifier les sources et compiler le tableau de bord
+        working-directory: admin
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run typecheck
+          npx vite build

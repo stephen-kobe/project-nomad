@@ -1,0 +1,224 @@
+{
+  "scope": "France métropolitaine et Corse",
+  "producer": [
+    "IGN",
+    "OFB",
+    "Sandre"
+  ],
+  "product": "BD TOPAGE 2026",
+  "sourceURL": "https://www.sandre.eaufrance.fr/v2/news/diffusion-du-millesime-2026-de-la-bd-topage-metropole",
+  "license": "Licence Ouverte / Open Licence 2.0",
+  "downloads": [
+    {
+      "name": "TronconHydrographique",
+      "url": "https://services.sandre.eaufrance.fr/telechargement/geo/ETH/BDTopage/2026/TronconHydrographique/TronconHydrographique_FXX-geojsons.zip",
+      "bytes": 631312368,
+      "sha256": "0d59a0577e21bef8387f518d581fd4f744be067c95f17c917b20837a15882bf9",
+      "lastModified": "Thu, 18 Jun 2026 15:52:02 GMT",
+      "etag": "\"6a341422-25a10ff0\"",
+      "members": [
+        {
+          "file": "TronconHydrographique_FXX.geojsons",
+          "size": 5424524348
+        }
+      ]
+    },
+    {
+      "name": "SurfaceElementaire",
+      "url": "https://services.sandre.eaufrance.fr/telechargement/geo/ETH/BDTopage/2026/SurfaceElementaire/SurfaceElementaire_FXX-geojsons.zip",
+      "bytes": 264553243,
+      "sha256": "f16921785f9f6b7274dce0e1b5b56625af34d9544cf412c25de63a96ece7bffc",
+      "lastModified": "Fri, 19 Jun 2026 08:59:32 GMT",
+      "etag": "\"6a3504f4-fc4c31b\"",
+      "members": [
+        {
+          "file": "SurfaceElementaire_FXX.geojsons",
+          "size": 1854180684
+        }
+      ]
+    },
+    {
+      "name": "PlanEau",
+      "url": "https://services.sandre.eaufrance.fr/telechargement/geo/ETH/BDTopage/2026/PlanEau/PlanEau_FXX-geojson.zip",
+      "bytes": 32449142,
+      "sha256": "91075fdffeddb9cd362ccccc830b0bbe08b181572d1759a69f45f68099d609e1",
+      "lastModified": "Thu, 18 Jun 2026 09:56:06 GMT",
+      "etag": "\"6a33c0b6-1ef2276\"",
+      "members": [
+        {
+          "file": "PlanEau_FXX.geojson",
+          "size": 236740965
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "lake_labels": {
+      "sourceFeatures": 34513,
+      "writtenFeatures": 19540,
+      "withoutName": 14973,
+      "corseFeatures": 80,
+      "persistence": {
+        "inconnu": 34513
+      },
+      "nature": {
+        "Plan d'eau - gravière": 1869,
+        "Plan d'eau - retenue": 25686,
+        "Plan d'eau - marais": 876,
+        "Plan d'eau - mare": 846,
+        "Plan d'eau - lac": 1881,
+        "Plan d'eau - estuaire": 43,
+        "PE - retenue - digue": 30,
+        "Plan d'eau - réservoir": 1472,
+        "PE – glaciers, névés": 316,
+        "PE - retenue - barrage": 1057,
+        "PE - retenue - bassinport": 41,
+        "PE-réservoir-bassinorage": 41,
+        "PE - réservoir -piscicult": 38,
+        "Ecoulement naturel": 40,
+        "Plan d'eau - lagune": 254,
+        "Canal": 15,
+        "PE - mine (exhaure)": 3,
+        "Ecoulement canalisé": 5
+      },
+      "position": {},
+      "widths": {},
+      "minZoom": {
+        "11": 3556,
+        "10": 8289,
+        "9": 5623,
+        "12": 2072
+      },
+      "empty": 0
+    },
+    "water": {
+      "sourceFeatures": 943640,
+      "writtenFeatures": 943640,
+      "withoutName": 943640,
+      "corseFeatures": 3697,
+      "persistence": {
+        "intermittent": 295042,
+        "permanent": 647792,
+        "inconnue": 782,
+        "sec": 11,
+        "éphémère": 13
+      },
+      "nature": {
+        "Ecoulement naturel": 59333,
+        "Plan d'eau - retenue": 457864,
+        "Plan d'eau - mare": 167585,
+        "Plan d'eau - réservoir": 180248,
+        "Plan d'eau - gravière": 8909,
+        "Plan d'eau - marais": 20859,
+        "PE-réservoir-bassinorage": 26892,
+        "Canal": 2798,
+        "PE - retenue - barrage": 2030,
+        "Ecoulement canalisé": 1011,
+        "Plan d'eau - lagune": 5656,
+        "Plan d'eau - lac": 4099,
+        "PE - réservoir -piscicult": 2994,
+        "PE – glaciers, névés": 1518,
+        "Plan d'eau - estuaire": 948,
+        "PE - retenue - bassinport": 307,
+        "PE - retenue - digue": 178,
+        "Inconnue": 330,
+        "PE - mine (exhaure)": 65,
+        "Conduit buse": 16
+      },
+      "position": {},
+      "widths": {},
+      "minZoom": {
+        "11": 185390,
+        "12": 679966,
+        "10": 60223,
+        "9": 13350,
+        "8": 3824,
+        "7": 762,
+        "6": 125
+      },
+      "empty": 0
+    },
+    "waterways": {
+      "sourceFeatures": 3077852,
+      "writtenFeatures": 3077852,
+      "withoutName": 2031016,
+      "corseFeatures": 93067,
+      "persistence": {
+        "permanent": 1307225,
+        "intermittent": 1770004,
+        "sec": 426,
+        "inconnue": 164,
+        "éphémère": 33
+      },
+      "nature": {
+        "Ecoulement naturel": 2529877,
+        "Plan d'eau - retenue": 139666,
+        "PE - retenue - barrage": 12100,
+        "Canal": 282363,
+        "Conduit forcé, aqueduc": 3713,
+        "Plan d'eau - réservoir": 7008,
+        "Conduit buse": 47875,
+        "Inconnue": 4611,
+        "PE - retenue - bassinport": 253,
+        "Plan d'eau - marais": 14993,
+        "Ecoulement canalisé": 9905,
+        "Plan d'eau - gravière": 550,
+        "Plan d'eau - lagune": 3590,
+        "Plan d'eau - lac": 4385,
+        "Ecoulement karstique": 5065,
+        "PE - retenue - digue": 268,
+        "PE – glaciers, névés": 568,
+        "Plan d'eau - estuaire": 7198,
+        "PE - réservoir -piscicult": 177,
+        "PE-réservoir-bassinorage": 192,
+        "Ecoulement endoréique": 2348,
+        "Plan d'eau - mare": 1144,
+        "Ecoulement hyporhéique": 1,
+        "PE - mine (exhaure)": 2
+      },
+      "position": {
+        "surface": 3015946,
+        "souterrain": 58100,
+        "inconnu": 2279,
+        "suspendu": 1527
+      },
+      "widths": {
+        "0_5": 2547955,
+        "Sans objet": 160049,
+        "15_50": 97908,
+        "5_15": 138385,
+        "MAJ": 111526,
+        "50": 21180,
+        "250_1250": 704,
+        "50_250": 53,
+        "inconnu": 47,
+        "1250": 45
+      },
+      "minZoom": {
+        "10": 489012,
+        "12": 2579575,
+        "8": 7844,
+        "9": 448,
+        "6": 46,
+        "7": 927
+      },
+      "empty": 0
+    }
+  },
+  "archive": {
+    "bytes": 1173212026,
+    "sha256": "d2131a68eb4dd2cdcdb6fd9f24ef5bae11ab7b4c1b1b9bc8dd8c67cc71a25b6b",
+    "tiles": 956159,
+    "nativeMinZoom": 6,
+    "nativeMaxZoom": 15
+  },
+  "display": {
+    "permanent": "trait bleu",
+    "intermittent": "tirets bleus",
+    "underground": "pointillés gris-bleu",
+    "fictitious": "Axes théoriques conservés dans les données et masqués pour afficher les surfaces physiques.",
+    "smallFeaturesMinZoom": 12,
+    "defaultEnabled": true
+  },
+  "geometryProcessing": "Tronçons et surfaces en WGS84 : coordonnées XY conservées. Plans d’eau Lambert 93 transformés en WGS84 pour les étiquettes ; point représentatif intérieur. Surfaces issues du jeu SurfaceElementaire, sans filtre sur la taille."
+}

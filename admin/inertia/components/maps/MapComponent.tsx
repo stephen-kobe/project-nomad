@@ -7,6 +7,7 @@ import Map, {
 } from 'react-map-gl/maplibre'
 import type { MapLayerMouseEvent, MapRef } from 'react-map-gl/maplibre'
 import maplibregl from 'maplibre-gl'
+import { installFrenchMapLayers, handleFrenchMapClick } from '~/lib/french_maps'
 import 'maplibre-gl/dist/maplibre-gl.css'
 
 import { Protocol } from 'pmtiles'
@@ -131,10 +132,10 @@ const isValidMarkerCoordinate = (marker: { longitude: number; latitude: number }
   marker.latitude >= -90 &&
   marker.latitude <= 90
 export default function MapComponent({
-                                       mapCommand,
-                                       isHoveringUI = false,
-                                       showCoordinatesEnabled = true,
-                                     }: MapComponentProps) {
+  mapCommand,
+  isHoveringUI = false,
+  showCoordinatesEnabled = true,
+}: MapComponentProps) {
   const mapRef = useRef<MapRef>(null)
   const animationFrameRef = useRef<number | null>(null)
   const handledMapCommandIdRef = useRef<number | null>(null)
@@ -152,9 +153,7 @@ export default function MapComponent({
   const getInitialScaleUnit = (): ScaleUnit => {
     const stored = localStorage.getItem('nomad:map-scale-unit')
 
-    return stored === 'metric' || stored === 'imperial' || stored === 'nautical'
-      ? stored
-      : 'metric'
+    return stored === 'metric' || stored === 'imperial' || stored === 'nautical' ? stored : 'metric'
   }
 
   const [scaleUnit, setScaleUnit] = useState<ScaleUnit>(getInitialScaleUnit)
@@ -279,6 +278,7 @@ export default function MapComponent({
 
   const handleMapClick = useCallback(
     (e: MapLayerMouseEvent) => {
+      if (handleFrenchMapClick(e)) return
       if (!confirmDiscardMarkerChanges()) return
 
       setPlacingMarker({ lng: e.lngLat.lng, lat: e.lngLat.lat })
@@ -320,7 +320,6 @@ export default function MapComponent({
     },
     [hideCoordinates, isHoveringUI, isDraggingMap, showCoordinatesEnabled]
   )
-
 
   const handleFlyTo = useCallback((longitude: number, latitude: number) => {
     setTargetIndicator(null)
@@ -381,7 +380,10 @@ export default function MapComponent({
               // ignore persistence failures (private mode, quota)
             }
           }}
-          onLoad={handleMapLoad}
+          onLoad={(event) => {
+            handleMapLoad()
+            void installFrenchMapLayers(maplibregl, event.target)
+          }}
           onMouseDown={() => {
             setIsDraggingMap(true)
             hideCoordinates()

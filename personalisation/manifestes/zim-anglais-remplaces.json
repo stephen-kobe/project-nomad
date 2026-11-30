@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-30",
+  "removals": [
+    {
+      "filename": "based.cooking_en_all_2026-08.zim",
+      "size_bytes": 15774733,
+      "reason": "Recettes : Cuisine libre française et Wikilivres installés."
+    },
+    {
+      "filename": "foss.cooking_en_all_2026-11.zim",
+      "size_bytes": 30424458,
+      "reason": "Recettes : Cuisine libre française et Wikilivres installés."
+    },
+    {
+      "filename": "www.ready.gov_en_2024-12.zim",
+      "size_bytes": 2429921822,
+      "reason": "Préparation générale aux crises : documents français Géorisques, PIMS et Tous responsables."
+    },
+    {
+      "filename": "wwwnc.cdc.gov_en_all_2024-11.zim",
+      "size_bytes": 178326622,
+      "reason": "Conseils voyageurs : rapport HCSP 2026 et note d’actualisation d’octobre 2026."
+    },
+    {
+      "filename": "canadian-prepper_en_bugoutconcepts_2026-08.zim",
+      "size_bytes": 2886219997,
+      "reason": "Planification générale d’évacuation : PIMS et Tous responsables français."
+    },
+    {
+      "filename": "canadian-prepper_en_bugoutroll_2026-10.zim",
+      "size_bytes": 879089689,
+      "reason": "Kit d’urgence : fiche 72 h, PIMS et Tous responsables français."
+    },
+    {
+      "filename": "urban-prepper_en_all_2026-08.zim",
+      "size_bytes": 2245235674,
+      "reason": "Préparation générale du foyer : fonds crises et autonomie français."
+    }
+  ]
+}
