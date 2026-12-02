@@ -1,0 +1,41 @@
+{
+  "edition": "2026-09-15",
+  "provider": "IGN",
+  "product": "BD TOPO 3.5",
+  "coverage": "France entière, selon la livraison nationale IGN FRA",
+  "license": "Licence Ouverte / Open Licence 2.0",
+  "catalog_url": "https://data.geopf.fr/chunk/telechargement/resource/BDTOPO_PQT/BDTOPO_TOUSTHEMES_3-5_GEOPARQUET_WGS84G_FRA_2026-09-15",
+  "downloads": [
+    {
+      "name": "collectivite_territoriale.parquet",
+      "size_bytes": 67654968,
+      "url": "https://data.geopf.fr/chunk/telechargement/download/BDTOPO_PQT/BDTOPO_TOUSTHEMES_3-5_GEOPARQUET_WGS84G_FRA_2026-09-15/collectivite_territoriale.parquet"
+    },
+    {
+      "name": "departement.parquet",
+      "size_bytes": 66934455,
+      "url": "https://data.geopf.fr/chunk/telechargement/download/BDTOPO_PQT/BDTOPO_TOUSTHEMES_3-5_GEOPARQUET_WGS84G_FRA_2026-09-15/departement.parquet"
+    },
+    {
+      "name": "troncon_de_route.parquet",
+      "size_bytes": 3910283475,
+      "url": "https://data.geopf.fr/chunk/telechargement/download/BDTOPO_PQT/BDTOPO_TOUSTHEMES_3-5_GEOPARQUET_WGS84G_FRA_2026-09-15/troncon_de_route.parquet"
+    },
+    {
+      "name": "batiment.parquet",
+      "size_bytes": 7389784917,
+      "url": "https://data.geopf.fr/chunk/telechargement/download/BDTOPO_PQT/BDTOPO_TOUSTHEMES_3-5_GEOPARQUET_WGS84G_FRA_2026-09-15/batiment.parquet"
+    }
+  ],
+  "offline_profile": {
+    "vector_url": "/france-topo/detail/france-detail.bin",
+    "edition": "2026-09-15",
+    "terrain_max_zoom": 14,
+    "replace_sources": [
+      "fr_20261127_z15",
+      "00-france-complement-z0-14",
+      "france-complement-z15",
+      "brest-z15"
+    ]
+  }
+}

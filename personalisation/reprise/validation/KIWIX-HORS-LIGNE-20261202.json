@@ -1,0 +1,20 @@
+{
+  "state": "complete",
+  "checked_at": "2026-12-02T09:06:49+0100",
+  "languages": {
+    "eng": 35,
+    "fra": 9
+  },
+  "opened_contents": {
+    "eng": {
+      "path": "/content/devdocs_en_docker_2026-10",
+      "status": 200,
+      "bytes": 1215
+    },
+    "fra": {
+      "path": "/content/wikibooks_fr_all_maxi_2026-10",
+      "status": 200,
+      "bytes": 24630
+    }
+  }
+}

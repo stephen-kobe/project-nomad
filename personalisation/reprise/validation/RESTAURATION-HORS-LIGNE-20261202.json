@@ -1,0 +1,20 @@
+{
+  "stage": "complete",
+  "updated_at": "2026-12-02T09:12:05+0100",
+  "kit_packages": 100,
+  "kit_bytes": 125850562,
+  "real_docker_restore": true,
+  "internet_blocked": true,
+  "reboot_verified": true,
+  "document_updated": true,
+  "checksums_verified": true,
+  "temporary_vm_removed": true,
+  "os": "Ubuntu Server cloud 26.04.1 LTS",
+  "architecture": "amd64",
+  "zim_files": 44,
+  "english_zim_files": 35,
+  "french_zim_files": 9,
+  "terrain_tiles": 291584,
+  "accounts_and_inventory_match_backup": true,
+  "test_type": "Restauration réelle en VM KVM, Ubuntu sans Docker au départ ; QEMU user restrict=on ; installation locale puis redémarrage"
+}

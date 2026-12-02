@@ -37,6 +37,18 @@ Les raccourcis qui pointaient vers `ANCIENNE_IP` seront corrigés vers `NOUVELLE
 
 L’export refuse les volumes persistants hors du dossier d’installation et les volumes nommés inconnus, pour ne pas annoncer une sauvegarde complète qui oublierait des données. Le volume de communication de l’updater est éphémère et recréé. Les périphériques matériels spécifiques doivent également exister sur la machine de destination.
 
+## Sauvegarde complète et restauration sans Internet
+
+Le dossier [reprise](reprise/README.md) rassemble la [procédure complète](reprise/documentation/RESTAURATION.md), la simulation et le test réel en VM. La reprise part d’Ubuntu 26.04 amd64 seul et utilise le lot local de 100 paquets.
+
+```bash
+sudo python3 personalisation/scripts/backup_complete.py
+```
+
+La sauvegarde privée inclut les images Docker, les comptes, les bases, les cartes, les contenus et Homebox. Elle ne doit jamais être publiée sur GitHub. Les paquets publics de prérequis sont distribués séparément ; leurs versions et empreintes sont versionnées.
+
+Une restauration réelle a réussi le 2 décembre 2026 dans une VM Ubuntu Server 26.04.1 LTS amd64 sans Docker au départ : installation locale, images et données restaurées, comptes et inventaire conformes, neuf conteneurs démarrés, puis applications et carte nationale disponibles après redémarrage, Internet bloqué. Voir le [bilan public](reprise/validation/RESTAURATION-HORS-LIGNE-20261202.json).
+
 ## Installer à neuf depuis le fork
 
 Cette option crée une installation française avec de nouveaux comptes. Elle nécessite Internet pour compiler l’image, récupérer les dépendances et télécharger les contenus. Les éditeurs peuvent déplacer ou retirer des fichiers : les empreintes refusent une source modifiée plutôt que de remplacer silencieusement un document. La migration ci-dessus reste le moyen de conserver exactement les contenus présents aujourd’hui.
@@ -80,6 +92,23 @@ sudo ./personalisation/installer.sh --mise-a-jour --hote ADRESSE_DE_LA_MACHINE
 
 Cette commande reconstruit l’image française, garde les secrets et les volumes, sauvegarde l’ancien compose et retire les anciens montages de fichiers JS compilés. Elle conserve les données et les comptes. Elle ne retélécharge pas les contenus.
 
+## Cartes détaillées hors ligne
+
+L’extension `cartes/detail.js` ajoute les rues, chemins et bâtiments de la **BD TOPO IGN du 15 septembre 2026**, selon la livraison nationale FRA. Les géométries restent vectorielles aux niveaux natifs 14 à 16, avec un affichage détaillé à partir du niveau 15. Le relief Mapterhorn peut être complété aux niveaux 13 et 14 ; les courbes descendent jusqu’à un pas de 5 m. Ce pas ne garantit pas une précision altimétrique de 5 m. Les itinéraires et points de randonnée existants sont conservés.
+
+Les sources et licences figurent dans `manifestes/france-detail.json` et dans les attributions de la carte. `prepare_detailed_maps.py` télécharge les fichiers IGN avec contrôle de taille et empreintes ; `build_detailed_maps.py` les convertit avec DuckDB Spatial et Tippecanoe. `prepare_terrain.py` extrait et contrôle les tuiles Mapterhorn sélectionnées dans le catalogue local. Pour les gros lots, `build_partitioned_maps.py` répartit les objets par centre d’emprise et contrôle les totaux de chaque zone avant de réunir les tuiles. Chaque objet appartient à une seule zone. `merge_detailed_maps.py` peut réunir les archives en conservant à l’identique les tuiles indépendantes ; seules les tuiles partagées nécessitent une réunion de leurs attributs, sans modifier les commandes géométriques. Cette méthode utilise le disque de préparation pour ses fichiers temporaires, et non le dossier temporaire en mémoire. Les totaux d’objets source sont conservés séparément des occurrences dans plusieurs tuiles et niveaux. `verify_detailed_archive.py` contrôle les rues, bâtiments et sentiers dans des échantillons de métropole, de Corse et d’outre-mer. Ces étapes nécessitent Internet et de l’espace temporaire ; les archives et tuiles produites restent hors de Git.
+
+Une fois le dossier de préparation complet, figer les programmes, l’index du relief et les empreintes avant installation :
+
+```bash
+python3 personalisation/scripts/install_detailed_maps.py /CHEMIN/DONNEES --prepare
+sudo python3 personalisation/scripts/install_detailed_maps.py /CHEMIN/DONNEES
+```
+
+L’installation vérifie les empreintes de chaque tuile, conserve les programmes précédents dans `storage/maps/france-topo-backup-DATE`, transfère les données sur le même disque puis installe le profil en dernier. Une erreur pendant l’installation restaure les programmes et remet les données dans le dossier de préparation. Le bilan lisible est `/var/tmp/nomad-map-upgrade-status.json`. Aucun redémarrage de conteneur n’est nécessaire ; recharger la carte dans le navigateur.
+
+L’archive supplémentaire est installée dans `france-topo/detail/france-detail.bin`. Son contenu reste au format PMTiles ; le suffixe `.bin` évite que la découverte récursive de Nomad l’ajoute aux fonds Protomaps classiques. `fix_detail_discovery.py` corrige une installation antérieure avec sauvegarde et vérification HTTP. Les polices, cartes, courbes et calculs de pentes utilisent les ressources locales de NOMAD. Le fonctionnement hors ligne est conservé après la préparation.
+
 ## Vérifications
 
 ```bash
@@ -92,6 +121,6 @@ npm run typecheck
 npx vite build
 ```
 
-La vérification TypeScript et la compilation des ressources web sont faites sur les sources personnalisées. Les tests vérifient notamment le refus d’écraser une installation, les téléchargements contrôlés par empreinte, les fichiers privés, les archives avec chemins sortants et le redémarrage après une copie interrompue. Une restauration Docker complète doit encore être essayée sur une machine ou une VM vierge : la session d’édition n’a pas accès au démon Docker de l’hôte. Les scripts ne prétendent pas qu’un test de restauration réel a été effectué.
+La vérification TypeScript et la compilation des ressources web sont faites sur les sources personnalisées. Les tests vérifient notamment le refus d’écraser une installation, les téléchargements contrôlés par empreinte, les fichiers privés, les archives avec chemins sortants et le redémarrage après une copie interrompue. Une restauration Docker complète a réussi dans une VM distincte avec Internet bloqué, puis après redémarrage, le 2 décembre 2026. La simulation antérieure reste documentée séparément. Le test couvre la version d’Ubuntu et le matériel virtuel du rapport ; il ne valide pas toutes les machines Linux.
 
 Les documents PDF et données cartographiques conservent les licences et conditions de leurs éditeurs ; voir les manifestes, notices et attributions. Les modifications du code du projet restent sous la licence Apache 2.0 du dépôt.

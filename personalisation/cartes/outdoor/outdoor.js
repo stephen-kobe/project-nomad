@@ -77,7 +77,7 @@ export function installOfflineOutdoor(lib,map,panel){
   const status=textElement('p','');status.setAttribute('role','status');status.hidden=true;section.append(status);details.append(section);
   function installLayers(){
     if(!map.getSource(SOURCE))map.addSource(SOURCE,{type:'vector',url:'pmtiles://'+new URL('france-outdoor.tiles',base).href,attribution:`<a href="${new URL('attribution.html',base).href}">© les contributeurs OpenStreetMap · ODbL 1.0</a>`});
-    if(!map.getSource(SLOPE_SOURCE))map.addSource(SLOPE_SOURCE,{type:'raster',tiles:['nomad-slopes://{z}/{x}/{y}'],tileSize:512,minzoom:0,maxzoom:12,bounds:[-5.8,41.2,10,51.2],attribution:'Pentes calculées depuis les altitudes locales · Mapterhorn'});
+    if(!map.getSource(SLOPE_SOURCE))map.addSource(SLOPE_SOURCE,{type:'raster',tiles:['nomad-slopes://{z}/{x}/{y}'],tileSize:512,minzoom:0,maxzoom:14,bounds:[-63.3,-21.5,55.95,51.2],attribution:'Pentes calculées depuis les altitudes locales · Mapterhorn'});
     if(!map.getLayer(SLOPES))map.addLayer({id:SLOPES,type:'raster',source:SLOPE_SOURCE,minzoom:8,paint:{'raster-opacity':0.85,'raster-fade-duration':0,'raster-resampling':'nearest'}},map.getLayer('nomad-offline-hillshade')?'nomad-offline-hillshade':undefined);
     const before=map.getStyle().layers.find(l=>l.type==='symbol')?.id;
     for(const [key,ids,color,dash] of [['hike',HIKING,'#c32e40',false],['bike',CYCLING,'#1267b0',true]]){

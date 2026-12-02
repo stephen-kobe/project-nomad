@@ -91,3 +91,23 @@ __pycache__/
 *.pmtiles
 *.mbtiles
 *.sqlite3
+
+# Préparation et sauvegardes privées (hors Git)
+/cartes-france-detail/
+/publication-github/
+*.deb
+*.parquet
+*.qcow2
+*.img
+*.iso
+*.tar
+*.tar.gz
+*.sqlite
+*.db
+france-detail.bin
+/personalisation/reprise/hors-ligne/apt/
+/personalisation/reprise/hors-ligne/outils/
+/personalisation/reprise/hors-ligne/vm/
+/personalisation/reprise/hors-ligne/prerequis-offline/debs/
+/personalisation/reprise/hors-ligne/ETAT.json
+/personalisation/reprise/hors-ligne/RAPPORT-RESTAURATION-HORS-LIGNE.json

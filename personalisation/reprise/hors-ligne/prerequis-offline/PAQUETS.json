@@ -1,0 +1,709 @@
+{
+  "ubuntu": "26.04",
+  "architecture": "amd64",
+  "source": "Dépôts Ubuntu signés resolute, resolute-updates et resolute-security",
+  "resolver": "APT avec état des paquets installé vide ; recommandations désactivées ; apparmor explicitement inclus",
+  "packages": [
+    {
+      "package": "adduser",
+      "version": "3.153ubuntu1",
+      "architecture": "all",
+      "filename": "adduser_3.153ubuntu1_all.deb",
+      "size_bytes": 194420
+    },
+    {
+      "package": "apparmor",
+      "version": "5.0.2-0ubuntu1~26.04.1",
+      "architecture": "amd64",
+      "filename": "apparmor_5.0.2-0ubuntu1~26.04.1_amd64.deb",
+      "size_bytes": 379516
+    },
+    {
+      "package": "base-passwd",
+      "version": "3.6.8",
+      "architecture": "amd64",
+      "filename": "base-passwd_3.6.8_amd64.deb",
+      "size_bytes": 54908
+    },
+    {
+      "package": "ca-certificates",
+      "version": "20261130ubuntu0.26.04.1",
+      "architecture": "all",
+      "filename": "ca-certificates_20261130ubuntu0.26.04.1_all.deb",
+      "size_bytes": 130510
+    },
+    {
+      "package": "containerd",
+      "version": "2.2.2-0ubuntu1.2",
+      "architecture": "amd64",
+      "filename": "containerd_2.2.2-0ubuntu1.2_amd64.deb",
+      "size_bytes": 28053704
+    },
+    {
+      "package": "coreutils-from-uutils",
+      "version": "0.0.0~ubuntu25",
+      "architecture": "all",
+      "filename": "coreutils-from-uutils_0.0.0~ubuntu25_all.deb",
+      "size_bytes": 7124
+    },
+    {
+      "package": "coreutils",
+      "version": "9.5-1ubuntu2+0.0.0~ubuntu25",
+      "architecture": "all",
+      "filename": "coreutils_9.5-1ubuntu2+0.0.0~ubuntu25_all.deb",
+      "size_bytes": 3060
+    },
+    {
+      "package": "debconf",
+      "version": "1.5.92",
+      "architecture": "all",
+      "filename": "debconf_1.5.92_all.deb",
+      "size_bytes": 127278
+    },
+    {
+      "package": "docker-compose-v2",
+      "version": "2.40.3+ds1-0ubuntu1",
+      "architecture": "amd64",
+      "filename": "docker-compose-v2_2.40.3+ds1-0ubuntu1_amd64.deb",
+      "size_bytes": 14760138
+    },
+    {
+      "package": "docker.io",
+      "version": "29.1.3-0ubuntu4.1",
+      "architecture": "amd64",
+      "filename": "docker.io_29.1.3-0ubuntu4.1_amd64.deb",
+      "size_bytes": 35510476
+    },
+    {
+      "package": "dpkg",
+      "version": "1.23.7ubuntu1",
+      "architecture": "amd64",
+      "filename": "dpkg_1.23.7ubuntu1_amd64.deb",
+      "size_bytes": 1284540
+    },
+    {
+      "package": "gcc-16-base",
+      "version": "16-20260322-1ubuntu1",
+      "architecture": "amd64",
+      "filename": "gcc-16-base_16-20260322-1ubuntu1_amd64.deb",
+      "size_bytes": 38296
+    },
+    {
+      "package": "gnu-coreutils",
+      "version": "9.7-3ubuntu2.1",
+      "architecture": "amd64",
+      "filename": "gnu-coreutils_9.7-3ubuntu2.1_amd64.deb",
+      "size_bytes": 1338766
+    },
+    {
+      "package": "iproute2",
+      "version": "6.19.0-1ubuntu1.1",
+      "architecture": "amd64",
+      "filename": "iproute2_6.19.0-1ubuntu1.1_amd64.deb",
+      "size_bytes": 1197918
+    },
+    {
+      "package": "iptables",
+      "version": "1.8.11-2ubuntu3",
+      "architecture": "amd64",
+      "filename": "iptables_1.8.11-2ubuntu3_amd64.deb",
+      "size_bytes": 381074
+    },
+    {
+      "package": "kmod",
+      "version": "34.2-2ubuntu2",
+      "architecture": "amd64",
+      "filename": "kmod_34.2-2ubuntu2_amd64.deb",
+      "size_bytes": 100832
+    },
+    {
+      "package": "libacl1",
+      "version": "2.3.2-2",
+      "architecture": "amd64",
+      "filename": "libacl1_2.3.2-2_amd64.deb",
+      "size_bytes": 16752
+    },
+    {
+      "package": "libapparmor1",
+      "version": "5.0.2-0ubuntu1~26.04.1",
+      "architecture": "amd64",
+      "filename": "libapparmor1_5.0.2-0ubuntu1~26.04.1_amd64.deb",
+      "size_bytes": 51292
+    },
+    {
+      "package": "libattr1",
+      "version": "1:2.5.2-4ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "libattr1_1%3a2.5.2-4ubuntu0.1_amd64.deb",
+      "size_bytes": 12030
+    },
+    {
+      "package": "libaudit-common",
+      "version": "1:4.1.2-1ubuntu0.1",
+      "architecture": "all",
+      "filename": "libaudit-common_1%3a4.1.2-1ubuntu0.1_all.deb",
+      "size_bytes": 4958
+    },
+    {
+      "package": "libaudit1",
+      "version": "1:4.1.2-1ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "libaudit1_1%3a4.1.2-1ubuntu0.1_amd64.deb",
+      "size_bytes": 55114
+    },
+    {
+      "package": "libbpf1",
+      "version": "1:1.6.3-1ubuntu1",
+      "architecture": "amd64",
+      "filename": "libbpf1_1%3a1.6.3-1ubuntu1_amd64.deb",
+      "size_bytes": 184746
+    },
+    {
+      "package": "libbsd0",
+      "version": "0.12.2-2build2",
+      "architecture": "amd64",
+      "filename": "libbsd0_0.12.2-2build2_amd64.deb",
+      "size_bytes": 42312
+    },
+    {
+      "package": "libbz2-1.0",
+      "version": "1.0.8-6ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "libbz2-1.0_1.0.8-6ubuntu0.1_amd64.deb",
+      "size_bytes": 36158
+    },
+    {
+      "package": "libc-dev-bin",
+      "version": "2.43-2ubuntu2.7",
+      "architecture": "amd64",
+      "filename": "libc-dev-bin_2.43-2ubuntu2.7_amd64.deb",
+      "size_bytes": 23340
+    },
+    {
+      "package": "libc-gconv-modules-extra",
+      "version": "2.43-2ubuntu2.7",
+      "architecture": "amd64",
+      "filename": "libc-gconv-modules-extra_2.43-2ubuntu2.7_amd64.deb",
+      "size_bytes": 1362930
+    },
+    {
+      "package": "libc6-dev",
+      "version": "2.43-2ubuntu2.7",
+      "architecture": "amd64",
+      "filename": "libc6-dev_2.43-2ubuntu2.7_amd64.deb",
+      "size_bytes": 2295274
+    },
+    {
+      "package": "libc6",
+      "version": "2.43-2ubuntu2.7",
+      "architecture": "amd64",
+      "filename": "libc6_2.43-2ubuntu2.7_amd64.deb",
+      "size_bytes": 2104256
+    },
+    {
+      "package": "libcap-ng0",
+      "version": "0.8.5-4build5",
+      "architecture": "amd64",
+      "filename": "libcap-ng0_0.8.5-4build5_amd64.deb",
+      "size_bytes": 14366
+    },
+    {
+      "package": "libcap2-bin",
+      "version": "1:2.75-10ubuntu2",
+      "architecture": "amd64",
+      "filename": "libcap2-bin_1%3a2.75-10ubuntu2_amd64.deb",
+      "size_bytes": 33524
+    },
+    {
+      "package": "libcap2",
+      "version": "1:2.75-10ubuntu2",
+      "architecture": "amd64",
+      "filename": "libcap2_1%3a2.75-10ubuntu2_amd64.deb",
+      "size_bytes": 29264
+    },
+    {
+      "package": "libcom-err2",
+      "version": "1.47.2-3ubuntu4",
+      "architecture": "amd64",
+      "filename": "libcom-err2_1.47.2-3ubuntu4_amd64.deb",
+      "size_bytes": 27824
+    },
+    {
+      "package": "libcrypt1",
+      "version": "1:4.5.1-1",
+      "architecture": "amd64",
+      "filename": "libcrypt1_1%3a4.5.1-1_amd64.deb",
+      "size_bytes": 90730
+    },
+    {
+      "package": "libdb5.3t64",
+      "version": "5.3.28+dfsg2-10ubuntu1",
+      "architecture": "amd64",
+      "filename": "libdb5.3t64_5.3.28+dfsg2-10ubuntu1_amd64.deb",
+      "size_bytes": 762574
+    },
+    {
+      "package": "libdebconfclient0",
+      "version": "0.280ubuntu1",
+      "architecture": "amd64",
+      "filename": "libdebconfclient0_0.280ubuntu1_amd64.deb",
+      "size_bytes": 12384
+    },
+    {
+      "package": "libelf1t64",
+      "version": "0.194-4",
+      "architecture": "amd64",
+      "filename": "libelf1t64_0.194-4_amd64.deb",
+      "size_bytes": 57140
+    },
+    {
+      "package": "libexpat1",
+      "version": "2.7.4-1ubuntu0.4",
+      "architecture": "amd64",
+      "filename": "libexpat1_2.7.4-1ubuntu0.4_amd64.deb",
+      "size_bytes": 102756
+    },
+    {
+      "package": "libffi8",
+      "version": "3.5.2-4",
+      "architecture": "amd64",
+      "filename": "libffi8_3.5.2-4_amd64.deb",
+      "size_bytes": 26348
+    },
+    {
+      "package": "libgcc-s1",
+      "version": "16-20260322-1ubuntu1",
+      "architecture": "amd64",
+      "filename": "libgcc-s1_16-20260322-1ubuntu1_amd64.deb",
+      "size_bytes": 80312
+    },
+    {
+      "package": "libgmp10",
+      "version": "2:6.3.0+dfsg-5ubuntu2",
+      "architecture": "amd64",
+      "filename": "libgmp10_2%3a6.3.0+dfsg-5ubuntu2_amd64.deb",
+      "size_bytes": 256686
+    },
+    {
+      "package": "libgssapi-krb5-2",
+      "version": "1.22.1-2ubuntu4.3",
+      "architecture": "amd64",
+      "filename": "libgssapi-krb5-2_1.22.1-2ubuntu4.3_amd64.deb",
+      "size_bytes": 146898
+    },
+    {
+      "package": "libip4tc2",
+      "version": "1.8.11-2ubuntu3",
+      "architecture": "amd64",
+      "filename": "libip4tc2_1.8.11-2ubuntu3_amd64.deb",
+      "size_bytes": 24182
+    },
+    {
+      "package": "libip6tc2",
+      "version": "1.8.11-2ubuntu3",
+      "architecture": "amd64",
+      "filename": "libip6tc2_1.8.11-2ubuntu3_amd64.deb",
+      "size_bytes": 24446
+    },
+    {
+      "package": "libjansson4",
+      "version": "2.14-2build4",
+      "architecture": "amd64",
+      "filename": "libjansson4_2.14-2build4_amd64.deb",
+      "size_bytes": 33250
+    },
+    {
+      "package": "libk5crypto3",
+      "version": "1.22.1-2ubuntu4.3",
+      "architecture": "amd64",
+      "filename": "libk5crypto3_1.22.1-2ubuntu4.3_amd64.deb",
+      "size_bytes": 82044
+    },
+    {
+      "package": "libkeyutils1",
+      "version": "1.6.3-6ubuntu3",
+      "architecture": "amd64",
+      "filename": "libkeyutils1_1.6.3-6ubuntu3_amd64.deb",
+      "size_bytes": 10634
+    },
+    {
+      "package": "libkmod2",
+      "version": "34.2-2ubuntu2",
+      "architecture": "amd64",
+      "filename": "libkmod2_34.2-2ubuntu2_amd64.deb",
+      "size_bytes": 50890
+    },
+    {
+      "package": "libkrb5-3",
+      "version": "1.22.1-2ubuntu4.3",
+      "architecture": "amd64",
+      "filename": "libkrb5-3_1.22.1-2ubuntu4.3_amd64.deb",
+      "size_bytes": 361144
+    },
+    {
+      "package": "libkrb5support0",
+      "version": "1.22.1-2ubuntu4.3",
+      "architecture": "amd64",
+      "filename": "libkrb5support0_1.22.1-2ubuntu4.3_amd64.deb",
+      "size_bytes": 34792
+    },
+    {
+      "package": "liblzma5",
+      "version": "5.8.3-1ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "liblzma5_5.8.3-1ubuntu0.1_amd64.deb",
+      "size_bytes": 145800
+    },
+    {
+      "package": "libmd0",
+      "version": "1.1.0-2build4",
+      "architecture": "amd64",
+      "filename": "libmd0_1.1.0-2build4_amd64.deb",
+      "size_bytes": 27252
+    },
+    {
+      "package": "libmnl0",
+      "version": "1.0.5-3build1",
+      "architecture": "amd64",
+      "filename": "libmnl0_1.0.5-3build1_amd64.deb",
+      "size_bytes": 12560
+    },
+    {
+      "package": "libncursesw6",
+      "version": "6.6+20251231-1",
+      "architecture": "amd64",
+      "filename": "libncursesw6_6.6+20251231-1_amd64.deb",
+      "size_bytes": 150390
+    },
+    {
+      "package": "libnetfilter-conntrack3",
+      "version": "1.1.1-1",
+      "architecture": "amd64",
+      "filename": "libnetfilter-conntrack3_1.1.1-1_amd64.deb",
+      "size_bytes": 47520
+    },
+    {
+      "package": "libnfnetlink0",
+      "version": "1.0.2-3build1",
+      "architecture": "amd64",
+      "filename": "libnfnetlink0_1.0.2-3build1_amd64.deb",
+      "size_bytes": 15078
+    },
+    {
+      "package": "libnftables1",
+      "version": "1.1.6-1",
+      "architecture": "amd64",
+      "filename": "libnftables1_1.1.6-1_amd64.deb",
+      "size_bytes": 390468
+    },
+    {
+      "package": "libnftnl11",
+      "version": "1.3.1-1",
+      "architecture": "amd64",
+      "filename": "libnftnl11_1.3.1-1_amd64.deb",
+      "size_bytes": 72288
+    },
+    {
+      "package": "libpam-modules-bin",
+      "version": "1.7.0-5ubuntu3.2",
+      "architecture": "amd64",
+      "filename": "libpam-modules-bin_1.7.0-5ubuntu3.2_amd64.deb",
+      "size_bytes": 45650
+    },
+    {
+      "package": "libpam-modules",
+      "version": "1.7.0-5ubuntu3.2",
+      "architecture": "amd64",
+      "filename": "libpam-modules_1.7.0-5ubuntu3.2_amd64.deb",
+      "size_bytes": 193252
+    },
+    {
+      "package": "libpam0g",
+      "version": "1.7.0-5ubuntu3.2",
+      "architecture": "amd64",
+      "filename": "libpam0g_1.7.0-5ubuntu3.2_amd64.deb",
+      "size_bytes": 65002
+    },
+    {
+      "package": "libpcre2-8-0",
+      "version": "10.46-1ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "libpcre2-8-0_10.46-1ubuntu0.1_amd64.deb",
+      "size_bytes": 257422
+    },
+    {
+      "package": "libpython3-stdlib",
+      "version": "3.14.3-0ubuntu2",
+      "architecture": "amd64",
+      "filename": "libpython3-stdlib_3.14.3-0ubuntu2_amd64.deb",
+      "size_bytes": 8476
+    },
+    {
+      "package": "libpython3.14-minimal",
+      "version": "3.14.4-1ubuntu0.2",
+      "architecture": "amd64",
+      "filename": "libpython3.14-minimal_3.14.4-1ubuntu0.2_amd64.deb",
+      "size_bytes": 916446
+    },
+    {
+      "package": "libpython3.14-stdlib",
+      "version": "3.14.4-1ubuntu0.2",
+      "architecture": "amd64",
+      "filename": "libpython3.14-stdlib_3.14.4-1ubuntu0.2_amd64.deb",
+      "size_bytes": 2415042
+    },
+    {
+      "package": "libreadline8t64",
+      "version": "8.3-4",
+      "architecture": "amd64",
+      "filename": "libreadline8t64_8.3-4_amd64.deb",
+      "size_bytes": 164290
+    },
+    {
+      "package": "libseccomp2",
+      "version": "2.6.0-2ubuntu5",
+      "architecture": "amd64",
+      "filename": "libseccomp2_2.6.0-2ubuntu5_amd64.deb",
+      "size_bytes": 53010
+    },
+    {
+      "package": "libselinux1",
+      "version": "3.9-4build1",
+      "architecture": "amd64",
+      "filename": "libselinux1_3.9-4build1_amd64.deb",
+      "size_bytes": 90316
+    },
+    {
+      "package": "libsemanage-common",
+      "version": "3.9-1build1",
+      "architecture": "all",
+      "filename": "libsemanage-common_3.9-1build1_all.deb",
+      "size_bytes": 6828
+    },
+    {
+      "package": "libsemanage2",
+      "version": "3.9-1build1",
+      "architecture": "amd64",
+      "filename": "libsemanage2_3.9-1build1_amd64.deb",
+      "size_bytes": 99124
+    },
+    {
+      "package": "libsepol2",
+      "version": "3.9-2",
+      "architecture": "amd64",
+      "filename": "libsepol2_3.9-2_amd64.deb",
+      "size_bytes": 327664
+    },
+    {
+      "package": "libsqlite3-0",
+      "version": "3.46.1-9ubuntu0.5",
+      "architecture": "amd64",
+      "filename": "libsqlite3-0_3.46.1-9ubuntu0.5_amd64.deb",
+      "size_bytes": 720300
+    },
+    {
+      "package": "libssl3t64",
+      "version": "3.5.5-1ubuntu3.7",
+      "architecture": "amd64",
+      "filename": "libssl3t64_3.5.5-1ubuntu3.7_amd64.deb",
+      "size_bytes": 2368026
+    },
+    {
+      "package": "libstdc++6",
+      "version": "16-20260322-1ubuntu1",
+      "architecture": "amd64",
+      "filename": "libstdc++6_16-20260322-1ubuntu1_amd64.deb",
+      "size_bytes": 842676
+    },
+    {
+      "package": "libsystemd0",
+      "version": "259.9-0ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "libsystemd0_259.9-0ubuntu0.1_amd64.deb",
+      "size_bytes": 481432
+    },
+    {
+      "package": "libtinfo6",
+      "version": "6.6+20251231-1",
+      "architecture": "amd64",
+      "filename": "libtinfo6_6.6+20251231-1_amd64.deb",
+      "size_bytes": 110530
+    },
+    {
+      "package": "libtirpc-common",
+      "version": "1.3.7-0.1",
+      "architecture": "all",
+      "filename": "libtirpc-common_1.3.7-0.1_all.deb",
+      "size_bytes": 7114
+    },
+    {
+      "package": "libtirpc3t64",
+      "version": "1.3.7-0.1",
+      "architecture": "amd64",
+      "filename": "libtirpc3t64_1.3.7-0.1_amd64.deb",
+      "size_bytes": 80910
+    },
+    {
+      "package": "libuuid1",
+      "version": "2.41.3-3ubuntu2.2",
+      "architecture": "amd64",
+      "filename": "libuuid1_2.41.3-3ubuntu2.2_amd64.deb",
+      "size_bytes": 36688
+    },
+    {
+      "package": "libxtables12",
+      "version": "1.8.11-2ubuntu3",
+      "architecture": "amd64",
+      "filename": "libxtables12_1.8.11-2ubuntu3_amd64.deb",
+      "size_bytes": 36650
+    },
+    {
+      "package": "libzstd1",
+      "version": "1.5.7+dfsg-3",
+      "architecture": "amd64",
+      "filename": "libzstd1_1.5.7+dfsg-3_amd64.deb",
+      "size_bytes": 308174
+    },
+    {
+      "package": "linux-libc-dev",
+      "version": "7.0.0-44.44",
+      "architecture": "amd64",
+      "filename": "linux-libc-dev_7.0.0-44.44_amd64.deb",
+      "size_bytes": 1892760
+    },
+    {
+      "package": "login.defs",
+      "version": "1:4.17.4-2ubuntu3",
+      "architecture": "all",
+      "filename": "login.defs_1%3a4.17.4-2ubuntu3_all.deb",
+      "size_bytes": 65080
+    },
+    {
+      "package": "media-types",
+      "version": "14.0.0build1",
+      "architecture": "all",
+      "filename": "media-types_14.0.0build1_all.deb",
+      "size_bytes": 31434
+    },
+    {
+      "package": "netbase",
+      "version": "6.5build1",
+      "architecture": "all",
+      "filename": "netbase_6.5build1_all.deb",
+      "size_bytes": 13036
+    },
+    {
+      "package": "openssl-provider-legacy",
+      "version": "3.5.5-1ubuntu3.7",
+      "architecture": "amd64",
+      "filename": "openssl-provider-legacy_3.5.5-1ubuntu3.7_amd64.deb",
+      "size_bytes": 39682
+    },
+    {
+      "package": "openssl",
+      "version": "3.5.5-1ubuntu3.7",
+      "architecture": "amd64",
+      "filename": "openssl_3.5.5-1ubuntu3.7_amd64.deb",
+      "size_bytes": 1242886
+    },
+    {
+      "package": "passwd",
+      "version": "1:4.17.4-2ubuntu3",
+      "architecture": "amd64",
+      "filename": "passwd_1%3a4.17.4-2ubuntu3_amd64.deb",
+      "size_bytes": 1138148
+    },
+    {
+      "package": "pigz",
+      "version": "2.8-1build1",
+      "architecture": "amd64",
+      "filename": "pigz_2.8-1build1_amd64.deb",
+      "size_bytes": 66850
+    },
+    {
+      "package": "python3-minimal",
+      "version": "3.14.3-0ubuntu2",
+      "architecture": "amd64",
+      "filename": "python3-minimal_3.14.3-0ubuntu2_amd64.deb",
+      "size_bytes": 25808
+    },
+    {
+      "package": "python3.14-minimal",
+      "version": "3.14.4-1ubuntu0.2",
+      "architecture": "amd64",
+      "filename": "python3.14-minimal_3.14.4-1ubuntu0.2_amd64.deb",
+      "size_bytes": 2579044
+    },
+    {
+      "package": "python3.14",
+      "version": "3.14.4-1ubuntu0.2",
+      "architecture": "amd64",
+      "filename": "python3.14_3.14.4-1ubuntu0.2_amd64.deb",
+      "size_bytes": 830272
+    },
+    {
+      "package": "python3",
+      "version": "3.14.3-0ubuntu2",
+      "architecture": "amd64",
+      "filename": "python3_3.14.3-0ubuntu2_amd64.deb",
+      "size_bytes": 22938
+    },
+    {
+      "package": "readline-common",
+      "version": "8.3-4",
+      "architecture": "all",
+      "filename": "readline-common_8.3-4_all.deb",
+      "size_bytes": 61514
+    },
+    {
+      "package": "rpcsvc-proto",
+      "version": "1.4.3-1build1",
+      "architecture": "amd64",
+      "filename": "rpcsvc-proto_1.4.3-1build1_amd64.deb",
+      "size_bytes": 68294
+    },
+    {
+      "package": "runc",
+      "version": "1.4.0-0ubuntu1",
+      "architecture": "amd64",
+      "filename": "runc_1.4.0-0ubuntu1_amd64.deb",
+      "size_bytes": 9827920
+    },
+    {
+      "package": "rust-coreutils",
+      "version": "0.10.0-1ubuntu2~26.04.1",
+      "architecture": "amd64",
+      "filename": "rust-coreutils_0.10.0-1ubuntu2~26.04.1_amd64.deb",
+      "size_bytes": 4515460
+    },
+    {
+      "package": "tar",
+      "version": "1.35+dfsg-4ubuntu0.4",
+      "architecture": "amd64",
+      "filename": "tar_1.35+dfsg-4ubuntu0.4_amd64.deb",
+      "size_bytes": 258266
+    },
+    {
+      "package": "tzdata",
+      "version": "2026f-0ubuntu0.26.04.1",
+      "architecture": "all",
+      "filename": "tzdata_2026f-0ubuntu0.26.04.1_all.deb",
+      "size_bytes": 193408
+    },
+    {
+      "package": "xz-utils",
+      "version": "5.8.3-1ubuntu0.1",
+      "architecture": "amd64",
+      "filename": "xz-utils_5.8.3-1ubuntu0.1_amd64.deb",
+      "size_bytes": 405688
+    },
+    {
+      "package": "zlib1g",
+      "version": "1:1.3.dfsg+really1.3.1-1ubuntu3.2",
+      "architecture": "amd64",
+      "filename": "zlib1g_1%3a1.3.dfsg+really1.3.1-1ubuntu3.2_amd64.deb",
+      "size_bytes": 61786
+    }
+  ],
+  "total_bytes": 125850562
+}

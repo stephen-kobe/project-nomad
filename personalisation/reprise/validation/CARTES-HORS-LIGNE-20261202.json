@@ -1,0 +1,11 @@
+{
+  "state": "complete",
+  "checked_at": "2026-12-02T09:10:11+0100",
+  "server_internet_blocked": true,
+  "browser_external_access_blocked_by_CSP": true,
+  "checked": [
+    "Chamonix sentiers IGN, relief, courbes et pentes",
+    "Paris bâtiments et rues détaillés IGN"
+  ],
+  "browser_console_errors": 0
+}

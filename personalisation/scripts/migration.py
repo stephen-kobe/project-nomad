@@ -15,6 +15,9 @@ import time
 import urllib.parse
 import urllib.request
 
+MYSQL_RUNTIME_SOCKET = PurePosixPath('mysql/mysql.sock')
+MYSQL_SOCKET_EXCLUDES = ('--exclude=./mysql/mysql.sock', '--exclude=mysql/mysql.sock')
+
 
 def run(*args, capture=False):
     return subprocess.check_output(args, text=True) if capture else subprocess.run(args, check=True)
@@ -50,6 +53,11 @@ def validate_members(archive):
             path = PurePosixPath(item.name)
             if path.is_absolute() or '..' in path.parts:
                 raise ValueError('Chemin interdit dans la sauvegarde : ' + item.name)
+            # Ce lien est recréé par MySQL et exclu de toute extraction.
+            if path == MYSQL_RUNTIME_SOCKET:
+                continue
+            if MYSQL_RUNTIME_SOCKET in path.parents:
+                raise ValueError('Chemin dans le socket MySQL interdit : ' + item.name)
             if item.isdev() or item.isfifo():
                 raise ValueError('Fichier spécial interdit : ' + item.name)
             if item.issym() or item.islnk():
@@ -115,7 +123,7 @@ def export_installation(root, bundle):
         print('Arrêt temporaire des applications pour une copie cohérente des bases de données.', flush=True)
         if running:
             run('docker', 'stop', '--time', '60', *running)
-        run('tar', '--numeric-owner', '--acls', '--xattrs', '-cpf', str(bundle / 'donnees.tar'), '-C', str(root), '.')
+        run('tar', *MYSQL_SOCKET_EXCLUDES, '--numeric-owner', '--acls', '--xattrs', '-cpf', str(bundle / 'donnees.tar'), '-C', str(root), '.')
         os.chmod(bundle / 'donnees.tar', 0o600)
     finally:
         # Redémarrer aussi en cas d’échec ou d’interruption de la copie.
@@ -190,7 +198,7 @@ def restore_installation(root, bundle, old_host, new_host):
         raise ValueError('Espace disque insuffisant pour les données restaurées.')
     run('docker', 'load', '-i', str(bundle / 'images.tar'))
     root.mkdir(exist_ok=True)
-    run('tar', '--numeric-owner', '--acls', '--xattrs', '-xpf', str(bundle / 'donnees.tar'), '-C', str(root))
+    run('tar', *MYSQL_SOCKET_EXCLUDES, '--numeric-owner', '--acls', '--xattrs', '-xpf', str(bundle / 'donnees.tar'), '-C', str(root))
     source = metadata['source_root']
     compose = relocate(metadata['compose'], source, str(root))
     # Le compose résolu contient déjà les montages de l’ancien override.

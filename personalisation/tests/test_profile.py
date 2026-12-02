@@ -50,6 +50,34 @@ class ProfileTests(unittest.TestCase):
                 archive.addfile(link)
             migration.validate_members(file)
 
+    def test_mysql_runtime_socket_is_excluded_from_restoration(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            for name in ['mysql/mysql.sock', './mysql/mysql.sock']:
+                archive_path = root / 'backup.tar'
+                with tarfile.open(archive_path, 'w') as archive:
+                    link = tarfile.TarInfo(name)
+                    link.type = tarfile.SYMTYPE
+                    link.linkname = '/var/run/mysqld/mysqld.sock'
+                    archive.addfile(link)
+                    data = tarfile.TarInfo('mysql/database.txt')
+                    data.size = 5
+                    archive.addfile(data, io.BytesIO(b'hello'))
+                migration.validate_members(archive_path)
+                output = root / ('dotted' if name.startswith('./') else 'plain')
+                output.mkdir()
+                migration.run('tar', *migration.MYSQL_SOCKET_EXCLUDES, '-xpf', str(archive_path), '-C', str(output))
+                self.assertFalse((output / 'mysql/mysql.sock').is_symlink())
+                self.assertEqual((output / 'mysql/database.txt').read_bytes(), b'hello')
+
+    def test_archive_rejects_children_under_mysql_runtime_socket(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / 'backup.tar'
+            with tarfile.open(path, 'w') as archive:
+                archive.addfile(tarfile.TarInfo('mysql/mysql.sock/escape'))
+            with self.assertRaises(ValueError):
+                migration.validate_members(path)
+
     def test_path_relocation_preserves_non_local_urls(self):
         result = migration.relocate({'Binds': ['/old/storage:/data'], 'url': 'https://publisher.example/document.pdf'}, '/old', '/new')
         self.assertEqual(result['Binds'], ['/new/storage:/data'])

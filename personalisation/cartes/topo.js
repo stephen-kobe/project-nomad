@@ -1,6 +1,7 @@
 import {installOfflineNature,handleOfflineNatureClick,isNaturePinPassThrough} from './nature/nature.js';
 import {installOfflineHydrography} from './hydro/hydro.js';
 import {installOfflineOutdoor,handleOfflineOutdoorClick as handleLegacyOutdoorClick} from './outdoor/outdoor.js';
+import {installOfflineDetail} from './detail.js';
 import mlcontour from './vendor/contour.mjs';
 const base=new URL('./',import.meta.url);
 const SOURCE_DEM='nomad-offline-dem';
@@ -17,7 +18,7 @@ function manager(lib){
  if(sharedDEM)return sharedDEM;
  if(mlcontour.workerUrl?.startsWith('blob:'))URL.revokeObjectURL(mlcontour.workerUrl);
  mlcontour.workerUrl=new URL('contour-worker.js',base).href;
- sharedDEM=new mlcontour.DemSource({id:'nomad-offline-topography',url:new URL('dem/',base).href+'{z}/{x}/{y}.webp',maxzoom:12,minzoom:0,encoding:'terrarium',worker:true,sparse:false,cacheSize:32,timeoutMs:20000});
+ sharedDEM=new mlcontour.DemSource({id:'nomad-offline-topography',url:new URL('dem/',base).href+'{z}/{x}/{y}.webp',maxzoom:14,minzoom:0,encoding:'terrarium',worker:true,sparse:false,cacheSize:32,timeoutMs:20000});
  sharedDEM.setupMaplibre(lib);return sharedDEM;
 }
 export function installOfflineTopography(lib,map){
@@ -46,8 +47,8 @@ export function installOfflineTopography(lib,map){
   }
   state.control=new TopographyControl();map.addControl(state.control);
   const installLayers=()=>{
-   if(!map.getSource(SOURCE_DEM))map.addSource(SOURCE_DEM,{type:'raster-dem',tiles:[dem.sharedDemProtocolUrl],tileSize:512,minzoom:0,maxzoom:12,encoding:'terrarium',attribution:`Relief : <a href="${new URL('attribution.html',base).href}">Mapterhorn · IGN et sources ouvertes</a>`});
-   if(!map.getSource(SOURCE_CONTOUR))map.addSource(SOURCE_CONTOUR,{type:'vector',tiles:[dem.contourProtocolUrl({multiplier:1,overzoom:0,thresholds:{10:[200,1000],11:[100,500],12:[50,250],13:[20,100]},contourLayer:'contours',elevationKey:'ele',levelKey:'level'})],minzoom:10,maxzoom:15});
+   if(!map.getSource(SOURCE_DEM))map.addSource(SOURCE_DEM,{type:'raster-dem',tiles:[dem.sharedDemProtocolUrl],tileSize:512,minzoom:0,maxzoom:14,encoding:'terrarium',attribution:`Relief : <a href="${new URL('attribution.html',base).href}">Mapterhorn · IGN et sources ouvertes</a>`});
+   if(!map.getSource(SOURCE_CONTOUR))map.addSource(SOURCE_CONTOUR,{type:'vector',tiles:[dem.contourProtocolUrl({multiplier:1,overzoom:0,thresholds:{10:[200,1000],11:[100,500],12:[50,250],13:[20,100],14:[10,50],15:[5,25]},contourLayer:'contours',elevationKey:'ele',levelKey:'level'})],minzoom:10,maxzoom:17});
    if(!map.getLayer(HILLS)){
     const overlays=map.getStyle().layers.filter(layer=>layer.type==='symbol'||layer.type==='line'||layer['source-layer']==='buildings').map(layer=>layer.id);
     map.addLayer({id:HILLS,type:'hillshade',source:SOURCE_DEM,paint:{'hillshade-exaggeration':0.35,'hillshade-shadow-color':'#493f35','hillshade-highlight-color':'#fffdf4','hillshade-accent-color':'#5b5043','hillshade-illumination-direction':315,'hillshade-illumination-anchor':'viewport'}});
@@ -60,7 +61,7 @@ export function installOfflineTopography(lib,map){
   };
   const onError=event=>{if(event.sourceId===SOURCE_DEM||event.sourceId===SOURCE_CONTOUR){state.failed=true;const p=state.control.status;p.hidden=false;p.dataset.error='true';p.textContent='Certaines données de relief ne sont pas disponibles.';console.warn('NOMAD topography:',event.error);}};
   map.on('error',onError);map.on('style.load',installLayers);map.once('remove',()=>{map.off('style.load',installLayers);map.off('error',onError);states.delete(map);});
-  installLayers();installOfflineOutdoor(lib,map,state.control.panel);installOfflineHydrography(lib,map,state.control.panel);installOfflineNature(lib,map,state.control.panel);
+  installLayers();installOfflineDetail(map,state.control.panel);installOfflineOutdoor(lib,map,state.control.panel);installOfflineHydrography(lib,map,state.control.panel);installOfflineNature(lib,map,state.control.panel);
  }catch(error){console.error('NOMAD: impossible d’ajouter la topographie.',error);}
 }
 
