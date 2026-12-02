@@ -1,0 +1,12 @@
+{
+  "state": "complete",
+  "checked_at": "2026-12-02T11:05:01+0100",
+  "release": "https://github.com/stephen-kobe/project-nomad/releases/tag/nomad-fr-hors-ligne-2026-12-02",
+  "download_url": "https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/nomad-prerequis-offline-ubuntu-26.04-amd64-20261202.tar.gz",
+  "anonymous_download": true,
+  "http_status": 200,
+  "bytes_downloaded": 125815818,
+  "sha256": "c8518b257a35df9f964c05f541d6bbb87eaab7e26cc476e27740fa2f4f27b511",
+  "matches_published_checksum": true,
+  "matches_local_archive": true
+}

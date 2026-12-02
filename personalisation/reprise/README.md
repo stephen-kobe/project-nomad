@@ -9,7 +9,7 @@ Ce dossier rassemble les outils et résultats publics de la reprise de Nomad. Il
 
 ## Lot de paquets public
 
-Le fichier `nomad-prerequis-offline-ubuntu-26.04-amd64-20261202.tar.gz`, accompagné de `SHA256SUMS`, est destiné aux fichiers téléchargeables de la version **nomad-fr-hors-ligne-2026-12-02**. Les `.deb` ne sont pas ajoutés à l’historique Git. La sauvegarde privée contient déjà ce lot.
+La [version nomad-fr-hors-ligne-2026-12-02](https://github.com/stephen-kobe/project-nomad/releases/tag/nomad-fr-hors-ligne-2026-12-02) fournit le [lot hors ligne](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/nomad-prerequis-offline-ubuntu-26.04-amd64-20261202.tar.gz) (125 815 818 octets, environ 126 Mo) et son fichier [SHA256SUMS](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/SHA256SUMS). Les `.deb` ne sont pas ajoutés à l’historique Git. La sauvegarde privée contient déjà ce lot.
 
 Télécharger et vérifier le lot avant une panne, l’extraire puis conserver le dossier `prerequis-offline` avec la sauvegarde. Sur Ubuntu 26.04 amd64 de remplacement, sans Internet :
 
@@ -18,6 +18,8 @@ sudo bash /CHEMIN/prerequis-offline/installer-hors-ligne.sh
 ```
 
 L’installateur refuse une machine où des conteneurs Nomad existent déjà. Il contrôle les empreintes et utilise uniquement les paquets locaux, sans dépôt en ligne, sans téléchargement et sans suppression de paquets. Les paquets conservent leurs licences et fichiers de copyright ; la licence du dépôt ne les remplace pas.
+
+Le téléchargement intégral sans authentification a été vérifié le 2 décembre 2026 ; son empreinte correspond à l’archive locale et au fichier publié. Voir le [bilan de téléchargement](validation/TELECHARGEMENT-LOT-20261202.json).
 
 ## Tests et préparation
 
