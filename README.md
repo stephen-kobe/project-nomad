@@ -1,5 +1,12 @@
 > **Version personnalisée française :** [installation, migration hors ligne et suivi des travaux](personalisation/README.fr.md).
 
+## Restauration entièrement hors ligne — version française
+
+- [Télécharger le lot hors ligne pour Ubuntu 26.04 amd64 (environ 126 Mo)](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/nomad-prerequis-offline-ubuntu-26.04-amd64-20261202.tar.gz) et son [fichier de contrôle SHA256SUMS](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/SHA256SUMS).
+- [Consulter le guide complet de restauration](personalisation/reprise/documentation/RESTAURATION.md).
+
+Le lot fournit Docker et ses dépendances pour une machine où Ubuntu est déjà installé. **La sauvegarde complète de Nomad reste indispensable pour récupérer les contenus, les cartes, les comptes et l’inventaire Homebox.** Ces données privées ne sont pas incluses dans le lot public ni dans ce dépôt. Conserver la sauvegarde, le lot et le guide avant une panne pour pouvoir restaurer sans Internet.
+
 <div align="center">
 <img src="admin/public/nomad-primary.svg" width="200" alt="Project NOMAD"/>
 
