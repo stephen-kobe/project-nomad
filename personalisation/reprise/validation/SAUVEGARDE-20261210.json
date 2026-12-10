@@ -1,0 +1,34 @@
+{
+  "state": "complete",
+  "finished_at": "2026-12-10T09:20:16+0100",
+  "previous_backup_preserved": true,
+  "full_restore_of_this_snapshot_tested": false,
+  "host_reboot_performed": false,
+  "backup_name": "nomad-20261210-085342",
+  "installation": {
+    "applications": {
+      "Nomad": 200,
+      "Kiwix": 200,
+      "Kolibri": 200,
+      "Homebox": 200
+    },
+    "maps": {
+      "national_map_sha256_verified": true,
+      "terrain_tiles": 291584,
+      "http_range_verified": true
+    },
+    "contents_unchanged": true,
+    "accounts_and_inventory_unchanged": true,
+    "french_ui_present": true,
+    "automatic_start_configured": true,
+    "zim_files": 44,
+    "english_zim_files": 35
+  },
+  "versions": {
+    "Nomad": "1.35.3-fr.1",
+    "Kiwix": "3.8.2",
+    "Kolibri": "0.19.5",
+    "Homebox": "0.27.1"
+  },
+  "scope": "Sauvegarde contrôlée par empreintes et contrôle des archives ; test réel des prérequis Docker séparé ; aucune restauration intégrale de ce nouveau snapshot."
+}

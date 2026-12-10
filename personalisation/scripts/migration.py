@@ -79,6 +79,24 @@ def relocate(value, source, destination):
     return value
 
 
+def ensure_map_readiness(root):
+    """Activer les couches du fork après une ancienne installation par JS monté."""
+    maps = root / 'storage/maps/france-topo'
+    profile = maps / 'profile.json'
+    if profile.exists():
+        return False
+    installed = maps / 'detail/installed.json'
+    if not installed.is_file() or not (maps / 'topo.js').is_file() or not (maps / 'dem').is_dir():
+        return False
+    metadata = json.loads(installed.read_text())
+    archive = maps / 'detail/france-detail.bin'
+    if not archive.is_file() or archive.stat().st_size != metadata['archive']['size_bytes']:
+        raise ValueError('Impossible d’activer des cartes détaillées incomplètes.')
+    private_json(profile, {'ready': True, 'source': 'profil-francais'})
+    os.chmod(profile, 0o644)
+    return True
+
+
 def export_installation(root, bundle):
     if bundle.exists():
         raise ValueError('La destination existe déjà. Choisissez un dossier vide nouveau.')
@@ -199,6 +217,7 @@ def restore_installation(root, bundle, old_host, new_host):
     run('docker', 'load', '-i', str(bundle / 'images.tar'))
     root.mkdir(exist_ok=True)
     run('tar', *MYSQL_SOCKET_EXCLUDES, '--numeric-owner', '--acls', '--xattrs', '-xpf', str(bundle / 'donnees.tar'), '-C', str(root))
+    ensure_map_readiness(root)
     source = metadata['source_root']
     compose = relocate(metadata['compose'], source, str(root))
     # Le compose résolu contient déjà les montages de l’ancien override.

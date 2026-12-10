@@ -1,6 +1,6 @@
 # NOMAD personnalisé en français
 
-Ce profil conserve les sources de la personnalisation française et les choix de contenus réalisés le 30 novembre 2026. Le dépôt amont reste [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad). La branche personnalisée part des sources **1.35.2** ; l’installation de référence fonctionnait en **1.35.1**. L’outil de migration conserve les images exactes de cette installation, sans la mettre à jour.
+Ce profil conserve les sources de la personnalisation française et les choix de contenus réalisés le 30 novembre 2026. Le dépôt amont reste [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad). La branche personnalisée intègre les sources **1.35.3** depuis le 9 décembre ; l’installation historique de référence fonctionnait en **1.35.1**. L’outil de migration conserve les images exactes de l’installation exportée, sans la mettre à jour.
 
 ## Ce qui est versionné
 
@@ -39,13 +39,15 @@ L’export refuse les volumes persistants hors du dossier d’installation et le
 
 ## Sauvegarde complète et restauration sans Internet
 
-Le dossier [reprise](reprise/README.md) rassemble la [procédure complète](reprise/documentation/RESTAURATION.md), la simulation et le test réel en VM. La reprise part d’Ubuntu 26.04 amd64 seul et utilise le lot local de 100 paquets.
+Le dossier [reprise](reprise/README.md) rassemble la [procédure complète](reprise/documentation/RESTAURATION.md), la simulation et le test réel en VM. La reprise part d’Ubuntu 26.04 amd64 seul et utilise le lot local de 119 paquets.
 
 ```bash
 sudo python3 personalisation/scripts/backup_complete.py
 ```
 
 La sauvegarde privée inclut les images Docker, les comptes, les bases, les cartes, les contenus et Homebox. Elle ne doit jamais être publiée sur GitHub. Les paquets publics de prérequis sont distribués séparément ; leurs versions et empreintes sont versionnées.
+
+Le 10 décembre, le lot actualisé (environ 134 Mo) a été installé en VM sans Internet. La sauvegarde récente a été contrôlée et la production a redémarré sur le noyau 7.0.0-48 avec Nomad, Kiwix, Kolibri, Homebox et les cartes disponibles. Voir le [rapport après redémarrage](reprise/validation/VERIFICATION-APRES-REDEMARRAGE-20261210.json). La restauration intégrale de ce nouveau snapshot n’a pas été rejouée.
 
 Une restauration réelle a réussi le 2 décembre 2026 dans une VM Ubuntu Server 26.04.1 LTS amd64 sans Docker au départ : installation locale, images et données restaurées, comptes et inventaire conformes, neuf conteneurs démarrés, puis applications et carte nationale disponibles après redémarrage, Internet bloqué. Voir le [bilan public](reprise/validation/RESTAURATION-HORS-LIGNE-20261202.json).
 

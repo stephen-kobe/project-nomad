@@ -22,7 +22,11 @@ def cloud():
  print('Image Ubuntu : signature et empreinte vérifiées',flush=True)
 def packages():
  run(['apt-get',*BASE,'update'],'apt-update.log');print('Métadonnées Ubuntu signées actualisées',flush=True)
- sets=[('prerequis-offline/debs',['docker.io=29.1.3-0ubuntu4.1','docker-compose-v2=2.40.3+ds1-0ubuntu1','containerd=2.2.2-0ubuntu1.2','runc=1.4.0-0ubuntu1','python3','tar','coreutils','iproute2','iptables','ca-certificates','apparmor','pigz','xz-utils','kmod','libc6-dev']),('outils/debs',['qemu-system-x86','qemu-utils','genisoimage'])]
+ # libuuid1 et plusieurs outils déjà présents dans l’image Ubuntu ont des
+ # dépendances de version exactes. Fournir la famille util-linux complète
+ # permet sa mise à niveau cohérente hors ligne, même depuis une image plus ancienne.
+ util_linux=['bsdextrautils','bsdutils','eject','fdisk','libblkid1','libfdisk1','libmount1','libsmartcols1','libuuid1','login','mount','rfkill','util-linux','util-linux-extra','uuid-runtime']
+ sets=[('prerequis-offline/debs',['docker.io=29.1.3-0ubuntu4.1','docker-compose-v2=2.40.3+ds1-0ubuntu1','containerd=2.2.2-0ubuntu1.2','runc=1.4.0-0ubuntu1','python3','tar','coreutils','iproute2','iptables','ca-certificates','apparmor','pigz','xz-utils','kmod','libc6-dev',*util_linux]),('outils/debs',['qemu-system-x86','qemu-utils','genisoimage'])]
  for folder,pkgs in sets:
   directory=ROOT/folder;directory.mkdir(parents=True,exist_ok=True)
   run(['apt-get',*BASE,'-o','Dir::Cache::archives='+str(directory),'--download-only','--no-install-recommends','-y','install',*pkgs],folder.replace('/','-')+'.log')

@@ -1,0 +1,23 @@
+{
+  "state": "complete",
+  "checked_at": "2026-12-10T15:01:58+0100",
+  "kernel": "7.0.0-48-generic",
+  "applications_http_200": [
+    "Nomad",
+    "Kiwix",
+    "Kolibri",
+    "Homebox"
+  ],
+  "maps": {
+    "national_map_http_range_matches_file": true,
+    "detail.js": true,
+    "topo.js": true,
+    "contour-worker.js": true,
+    "outdoor/dem-index.json": true,
+    "terrain_tile_matches_file": true
+  },
+  "zim_files": 44,
+  "english_zim_files": 35,
+  "reboot_required": false,
+  "scope": "Contrôle après redémarrage ; aucune nouvelle modification de la sauvegarde privée."
+}

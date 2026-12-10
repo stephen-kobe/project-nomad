@@ -3,13 +3,17 @@
 Ce dossier rassemble les outils et résultats publics de la reprise de Nomad. Il ne contient aucune sauvegarde privée, base utilisateur, clé SSH ou image Docker des applications.
 
 - [Procédure complète](documentation/RESTAURATION.md).
-- [Test réel hors ligne et après redémarrage](validation/RESTAURATION-HORS-LIGNE-20261202.json).
-- [Inventaire des 100 paquets](hors-ligne/prerequis-offline/PAQUETS.json) et [empreintes](hors-ligne/prerequis-offline/SHA256SUMS-PAQUETS).
+- [Test réel des prérequis sans Internet du 10 décembre](validation/PREREQUIS-HORS-LIGNE-20261210.json).
+- [Contrôle de la production après redémarrage](validation/VERIFICATION-APRES-REDEMARRAGE-20261210.json).
+- [Cartes et pages locales avec Internet bloqué dans le navigateur](validation/CARTES-HORS-LIGNE-20261210.json).
+- [Bilan de la nouvelle sauvegarde](validation/SAUVEGARDE-20261210.json).
+- [Restauration intégrale historique du 2 décembre](validation/RESTAURATION-HORS-LIGNE-20261202.json).
+- [Inventaire des 119 paquets](hors-ligne/prerequis-offline/PAQUETS.json) et [empreintes](hors-ligne/prerequis-offline/SHA256SUMS-PAQUETS).
 - [Kiwix restauré](validation/KIWIX-HORS-LIGNE-20261202.json) et [cartes hors ligne](validation/CARTES-HORS-LIGNE-20261202.json).
 
 ## Lot de paquets public
 
-La [version nomad-fr-hors-ligne-2026-12-02](https://github.com/stephen-kobe/project-nomad/releases/tag/nomad-fr-hors-ligne-2026-12-02) fournit le [lot hors ligne](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/nomad-prerequis-offline-ubuntu-26.04-amd64-20261202.tar.gz) (125 815 818 octets, environ 126 Mo) et son fichier [SHA256SUMS](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-02/SHA256SUMS). Les `.deb` ne sont pas ajoutés à l’historique Git. La sauvegarde privée contient déjà ce lot.
+La [version nomad-fr-hors-ligne-2026-12-10](https://github.com/stephen-kobe/project-nomad/releases/tag/nomad-fr-hors-ligne-2026-12-10) fournit le [lot hors ligne](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-10/nomad-prerequis-offline-ubuntu-26.04-amd64-20261210.tar.gz) (134 316 440 octets, environ 134 Mo) et son fichier [SHA256SUMS](https://github.com/stephen-kobe/project-nomad/releases/download/nomad-fr-hors-ligne-2026-12-10/SHA256SUMS). Les `.deb` ne sont pas ajoutés à l’historique Git. La sauvegarde privée contient déjà ce lot.
 
 Télécharger et vérifier le lot avant une panne, l’extraire puis conserver le dossier `prerequis-offline` avec la sauvegarde. Sur Ubuntu 26.04 amd64 de remplacement, sans Internet :
 
@@ -19,7 +23,9 @@ sudo bash /CHEMIN/prerequis-offline/installer-hors-ligne.sh
 
 L’installateur refuse une machine où des conteneurs Nomad existent déjà. Il contrôle les empreintes et utilise uniquement les paquets locaux, sans dépôt en ligne, sans téléchargement et sans suppression de paquets. Les paquets conservent leurs licences et fichiers de copyright ; la licence du dépôt ne les remplace pas.
 
-Le téléchargement intégral sans authentification a été vérifié le 2 décembre 2026 ; son empreinte correspond à l’archive locale et au fichier publié. Voir le [bilan de téléchargement](validation/TELECHARGEMENT-LOT-20261202.json).
+Le lot du 10 décembre inclut la famille util-linux nécessaire pour mettre à niveau les dépendances exactes d’une image Ubuntu antérieure sans suppression de paquets. Le test d’installation du lot est distinct du test de restauration intégrale historique ; la restauration intégrale du nouveau snapshot n’a pas été rejouée.
+
+L’[ancienne version du 2 décembre](https://github.com/stephen-kobe/project-nomad/releases/tag/nomad-fr-hors-ligne-2026-12-02) reste disponible avec son [bilan de téléchargement](validation/TELECHARGEMENT-LOT-20261202.json).
 
 ## Tests et préparation
 

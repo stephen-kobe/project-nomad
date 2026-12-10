@@ -74,7 +74,8 @@ def prepare_maps(root):
 def build_image():
     commit = subprocess.check_output(['git', '-C', str(REPO), 'rev-parse', '--short=12', 'HEAD'], text=True).strip()
     image = 'nomad-fr:' + commit
-    run('docker', 'build', '--build-arg', 'VERSION=1.35.2-fr.1', '--build-arg', 'VCS_REF=' + commit, '-t', image, str(REPO))
+    version = json.loads((REPO / 'package.json').read_text())['version'] + '-fr.1'
+    run('docker', 'build', '--build-arg', 'VERSION=' + version, '--build-arg', 'VCS_REF=' + commit, '-t', image, str(REPO))
     return image
 
 

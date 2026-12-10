@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/Crosstalk-Solutions/project-nomad",
-  "upstream_commit": "8dcb8ea2f05e7edda7292b15d565b77f6b9b14ad",
+  "upstream_commit": "2d2b6be2167567d8d931dae649bba68723450f2a",
   "installed_version": "1.35.1",
-  "source_version": "1.35.2",
-  "profile_date": "2026-11-30"
+  "source_version": "1.35.3",
+  "profile_date": "2026-12-09"
 }

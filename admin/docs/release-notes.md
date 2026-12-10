@@ -1,5 +1,14 @@
 # Release Notes
 
+## Unreleased
+
+### Features
+
+### Bug Fixes
+
+### Improvements
+- **Dependencies**: update various dependencies to their latest versions to improve security and stability (#1727). Thanks @jakeaturner for the contribution!
+
 ## Version 1.35.2 - November 24, 2026
 
 ### Features
@@ -1072,7 +1081,7 @@
 
 ## Support
 
-- **Discord:** [Join the Community](https://discord.com/invite/crosstalksolutions) — Get help, share your builds, and connect with other NOMAD users
+- **Discord:** [Join the Community](https://www.projectnomad.us/discord) — Get help, share your builds, and connect with other NOMAD users
 - **Bug Reports:** [GitHub Issues](https://github.com/Crosstalk-Solutions/project-nomad/issues)
 - **Website:** [www.projectnomad.us](https://www.projectnomad.us)
 

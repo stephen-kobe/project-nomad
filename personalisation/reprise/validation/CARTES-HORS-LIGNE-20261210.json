@@ -1,0 +1,20 @@
+{
+  "state": "complete",
+  "checked_at": "2026-12-10T08:52:27+0100",
+  "nomad_version": "1.35.3-fr.1",
+  "method": "Navigateur sur proxy local avec CSP limitant les ressources au réseau Nomad ; essais vers example.com et 1.1.1.1 bloqués",
+  "scope": "Blocage Internet du navigateur ; les serveurs de production ne sont pas déconnectés",
+  "external_fetches_blocked": true,
+  "paris_streets_and_ign_buildings_rendered": true,
+  "chamonix_paths_relief_and_contours_rendered": true,
+  "french_map_controls_present": true,
+  "non_blocking_warning": "Un pictogramme townhall absent du style, sans effet sur les rues, bâtiments et chemins.",
+  "applications_browser_check": {
+    "kiwix_french_catalogue_and_notice_loaded": true,
+    "kiwix_english_article_loaded": true,
+    "kolibri_0_19_5_french_signin_loaded": true,
+    "homebox_0_27_1_french_signin_loaded": true,
+    "authenticated_user_journey_tested": false,
+    "kiwix_local_french_pdf_served_http_206": true
+  }
+}
