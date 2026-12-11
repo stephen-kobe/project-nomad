@@ -27,6 +27,8 @@ Le lot du 10 décembre inclut la famille util-linux nécessaire pour mettre à n
 
 L’[ancienne version du 2 décembre](https://github.com/stephen-kobe/project-nomad/releases/tag/nomad-fr-hors-ligne-2026-12-02) reste disponible avec son [bilan de téléchargement](validation/TELECHARGEMENT-LOT-20261202.json).
 
+Le lot a été publié le 11 décembre 2026. Son téléchargement intégral sans authentification a été vérifié : taille et empreinte SHA-256 conformes au fichier publié et à l’archive locale. Voir le [bilan de téléchargement](validation/TELECHARGEMENT-LOT-20261211.json).
+
 ## Tests et préparation
 
 Test synthétique de la procédure, sans sauvegarde privée :
